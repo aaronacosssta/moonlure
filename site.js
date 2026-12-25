@@ -6,7 +6,15 @@
 
   const tabs = ['new', 'have'];
   if ($('t-new')) {
-    const show = k => tabs.forEach(q => { $('t-' + q).setAttribute('aria-selected', q === k); $('t-' + q).tabIndex = q === k ? 0 : -1; $('p-' + q).hidden = q !== k; });
+    const box = $('panels'); let now = '';
+    box.addEventListener('transitionend', e => { if (e.target === box) box.style.height = ''; });
+    const show = k => {
+      if (k === now) return; const from = box.offsetHeight, first = !now; now = k;
+      tabs.forEach(q => { $('t-' + q).setAttribute('aria-selected', q === k); $('t-' + q).tabIndex = q === k ? 0 : -1; $('p-' + q).hidden = q !== k; $('p-' + q).className = first ? '' : k === 'have' ? 'in-right' : 'in-left'; });
+      $('t-new').parentNode.classList.toggle('second', k === 'have'); if (first) return;
+      box.style.height = 'auto'; const to = box.offsetHeight; if (to === from) { box.style.height = ''; return; }
+      box.style.height = from + 'px'; box.offsetHeight; box.style.height = to + 'px';
+    };
     tabs.forEach((k, i) => { $('t-' + k).onclick = () => show(k); $('t-' + k).onkeydown = e => { if (/^Arrow(Left|Right)$/.test(e.key)) { const o = tabs[1 - i]; show(o); $('t-' + o).focus(); } }; });
     show(location.hash === '#update' ? 'have' : 'new');
     get('manifest.json').then(m => { if (m.full) $('full').textContent = 'For Windows 10 and 11, ' + Math.ceil(m.full / 1048576) + ' MB'; }).catch(() => {});
@@ -29,6 +37,6 @@
       const none = el('p', 'Nothing has been ' + only + ' yet.'); none.style.paddingBlock = '48px'; $('list').replaceChildren(...(out.length ? out : [none]));
     };
     draw('');
-    $('pick').onclick = e => { const b = e.target.closest('button'); if (!b) return; for (const q of $('pick').children) q.setAttribute('aria-pressed', q === b); draw(b.dataset.k); };
+    $('pick').onclick = e => { const b = e.target.closest('button'); if (!b) return; for (const q of $('pick').children) q.setAttribute('aria-pressed', q === b); const go = () => draw(b.dataset.k); document.startViewTransition && !matchMedia('(prefers-reduced-motion:reduce)').matches ? document.startViewTransition(go) : go(); };
   }).catch(() => {});
 }
