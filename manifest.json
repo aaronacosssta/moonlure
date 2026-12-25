@@ -1,17 +1,15 @@
 {
-    "version":  "0.2",
+    "version":  "0.3",
     "date":  "2026-12-25",
     "notes":  [
-                  "A home for every player, with furniture to buy and place",
-                  "Shields, blocking and parrying",
-                  "Redone enemies and bosses, each with attacks of its own",
-                  "Danger marks over your head right before a hit",
-                  "A bigger castle, a fishing dock and more villager homes",
-                  "Health, mana and stamina bars that grow as you upgrade"
+                  "Land a full combo and enemies and bosses stumble",
+                  "Daggers are held backwards, with a low thief stance",
+                  "The hotbar shows pictures of your real weapons",
+                  "Player characters have their old faces back"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  552532074,
-    "update":  367212157,
+    "full":  552903400,
+    "update":  367583330,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -219,9 +217,9 @@
                   },
                   {
                       "p":  "Moonlure.exe",
-                      "size":  174080,
-                      "sha":  "d1af87ca7032ffd0be4c79be56d12315f5cabf358db2ac52c5bcc2bcb755bf22",
-                      "zip":  92861
+                      "size":  305664,
+                      "sha":  "c8befb0ba5475f552d7a17e52c2b08bdd35557538052553d23fd9440e0f90731",
+                      "zip":  300253
                   },
                   {
                       "p":  "Moonlure/Content/Paks/global.ucas",
@@ -238,20 +236,26 @@
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
                       "size":  11626854,
-                      "sha":  "b78d97d6e05826eb6c1b47c2da0de342d8957b8a6dd5bdbb16f67fc68c97e719",
-                      "zip":  10254095
+                      "sha":  "554ce5e8e13c56f8fb029bf1f1755666b49f392a428aa69d31cdc2e8f07df643",
+                      "zip":  10253985
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  365859664,
-                      "sha":  "34461d100152d0bdad669d70d856cd4cfc060aeb510df2d06f23d76d3e32b144",
-                      "zip":  356682788
+                      "size":  365933424,
+                      "sha":  "35d239dbc3807e9c8748c127eaf392ea98e3ad6641e017b7b53e525a3e717b0e",
+                      "zip":  356753630
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  478630,
-                      "sha":  "6aeb78985b08786fc3e4159af3b3540355f2c42292b280ad4e2dc492a0695318",
-                      "zip":  275229
+                      "size":  479108,
+                      "sha":  "5c5e15ad64cd7bd315d8dd342c20de7dcab7856a6fd59006ea5e4fc1341da8b3",
+                      "zip":  275462
+                  },
+                  {
+                      "p":  "MoonlureGame.exe",
+                      "size":  174080,
+                      "sha":  "d1af87ca7032ffd0be4c79be56d12315f5cabf358db2ac52c5bcc2bcb755bf22",
+                      "zip":  92861
                   },
                   {
                       "p":  "NOTICES.txt",
@@ -270,6 +274,16 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.3",
+                    "date":  "2026-12-25",
+                    "notes":  [
+                                  "Land a full combo and enemies and bosses stumble",
+                                  "Daggers are held backwards, with a low thief stance",
+                                  "The hotbar shows pictures of your real weapons",
+                                  "Player characters have their old faces back"
+                              ]
+                },
                 {
                     "version":  "0.2",
                     "date":  "2026-12-25",
