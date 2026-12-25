@@ -1,12 +1,17 @@
 {
-    "version":  "0.1",
+    "version":  "0.2",
     "date":  "2026-12-25",
     "notes":  [
-                  "The first version sent to friends"
+                  "A home for every player, with furniture to buy and place",
+                  "Shields, blocking and parrying",
+                  "Redone enemies and bosses, each with attacks of its own",
+                  "Danger marks over your head right before a hit",
+                  "A bigger castle, a fishing dock and more villager homes",
+                  "Health, mana and stamina bars that grow as you upgrade"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  522737560,
-    "update":  null,
+    "full":  552532074,
+    "update":  367212157,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -195,6 +200,12 @@
                       "zip":  6193989
                   },
                   {
+                      "p":  "Engine/Saved/Config/Windows/Manifest.ini",
+                      "size":  25,
+                      "sha":  "531bfb7088f544a87ff1268a69a3648dc0648ba49aaca9c3c67d4c4dcf87f088",
+                      "zip":  45
+                  },
+                  {
                       "p":  "Host a game.bat",
                       "size":  320,
                       "sha":  "cd560c353ad0ef9a4507aa980acca3c871e6ba36766f1506841a03dbf681879e",
@@ -226,21 +237,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11618658,
-                      "sha":  "65d2e52a6308f0967fafbea7f23ff7da08ff9c3df016ef2464d405e2fe8edde9",
-                      "zip":  10244193
+                      "size":  11626854,
+                      "sha":  "b78d97d6e05826eb6c1b47c2da0de342d8957b8a6dd5bdbb16f67fc68c97e719",
+                      "zip":  10254095
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  335239040,
-                      "sha":  "da5c196dcf45a742268b45111ba4ba28a93fa152d5be3324c80d9d7acff72213",
-                      "zip":  326933281
+                      "size":  365859664,
+                      "sha":  "34461d100152d0bdad669d70d856cd4cfc060aeb510df2d06f23d76d3e32b144",
+                      "zip":  356682788
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  412450,
-                      "sha":  "1a9aec66422e183a729c32e9f88cdfa3674b4a2f04a5bba0e718242df8e9aa55",
-                      "zip":  240325
+                      "size":  478630,
+                      "sha":  "6aeb78985b08786fc3e4159af3b3540355f2c42292b280ad4e2dc492a0695318",
+                      "zip":  275229
                   },
                   {
                       "p":  "NOTICES.txt",
@@ -259,6 +270,18 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.2",
+                    "date":  "2026-12-25",
+                    "notes":  [
+                                  "A home for every player, with furniture to buy and place",
+                                  "Shields, blocking and parrying",
+                                  "Redone enemies and bosses, each with attacks of its own",
+                                  "Danger marks over your head right before a hit",
+                                  "A bigger castle, a fishing dock and more villager homes",
+                                  "Health, mana and stamina bars that grow as you upgrade"
+                              ]
+                },
                 {
                     "version":  "0.1",
                     "date":  "2026-12-25",
