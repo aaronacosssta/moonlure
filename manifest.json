@@ -1,15 +1,15 @@
 {
-    "version":  "0.4",
+    "version":  "0.5",
     "date":  "2026-12-25",
     "notes":  [
-                  "There\u0027s a main menu now, with three save files",
-                  "Wickle runs the perk stall down in the caves",
-                  "You can double jump, if you get lucky",
-                  "Every perk is carved into a glowing totem"
+                  "Every enemy and boss was remodeled, and they move like they mean it",
+                  "Perk tablets are real stone now, and they get dealt like cards",
+                  "New sounds and music all over the place",
+                  "Chunkier, lower-poly wizards"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  554292862,
-    "update":  368973631,
+    "full":  575639703,
+    "update":  390162199,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -235,21 +235,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11635100,
-                      "sha":  "40757d9af8cdb776b7d6217dd9c41daf990449c63051f8f858471d2fd6ff7519",
-                      "zip":  10259448
+                      "size":  11643296,
+                      "sha":  "e9732d16d6988cee5a18f397adadaffdc2d13c1db4755ac5497cca1a3b89cde3",
+                      "zip":  10269334
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  367470144,
-                      "sha":  "b09a40fd4ea2ede42d4303090d40b8cce0c9433041295b16a6d118c521720eb1",
-                      "zip":  358278844
+                      "size":  389115488,
+                      "sha":  "85b8ad7d331fab8d18b70a6afc4da4d1644978abd7b7af003932c34fb9191b74",
+                      "zip":  379592236
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  481829,
-                      "sha":  "096d7e7d1adc888dca132bc8169618dea9f94b75920d3565f40d22b5698316b3",
-                      "zip":  277066
+                      "size":  523484,
+                      "sha":  "8a8a740f0c7d82d92e88b23429713de7d27ac2604f0e2492def598ccfd6fb9e0",
+                      "zip":  300629
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -280,6 +280,16 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.5",
+                    "date":  "2026-12-25",
+                    "notes":  [
+                                  "Every enemy and boss was remodeled, and they move like they mean it",
+                                  "Perk tablets are real stone now, and they get dealt like cards",
+                                  "New sounds and music all over the place",
+                                  "Chunkier, lower-poly wizards"
+                              ]
+                },
                 {
                     "version":  "0.4",
                     "date":  "2026-12-25",
