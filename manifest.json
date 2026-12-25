@@ -1,0 +1,270 @@
+{
+    "version":  "0.1",
+    "date":  "2026-12-25",
+    "notes":  [
+                  "The first version sent to friends"
+              ],
+    "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
+    "full":  522737560,
+    "update":  null,
+    "files":  [
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
+                      "size":  2232688,
+                      "sha":  "21c06ca4106126b5f828fd083c9daaef3be6d604277d603f023eb08dc9f21c50",
+                      "zip":  980920
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/MsQuic/v220/win64/msquic.dll",
+                      "size":  2547080,
+                      "sha":  "c86f0b6fcb2abc95050c2c9e3dee8c4b13f57e997fd20a83820291a78fbb596f",
+                      "zip":  1246630
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll",
+                      "size":  5799024,
+                      "sha":  "8169da87952defae0bc8f14123c82a8253653a8479a4e412267b0c46fa02a5e2",
+                      "zip":  2143877
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll",
+                      "size":  59832,
+                      "sha":  "e3f5505c09a086363e29380fcf8fe54926ce02720da8ec77ac7eda686709c25a",
+                      "zip":  21513
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll",
+                      "size":  1724856,
+                      "sha":  "072e933401bed8c54fba8739b527588463cfa4e164736cdb887bf91a7f12b556",
+                      "zip":  252407
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll",
+                      "size":  48568,
+                      "sha":  "6f89b116854a4a6dc3d8b83c92a6e9fe40913d88c7d93a6b42a0ffb47c1d08df",
+                      "zip":  26889
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_api_dump.dll",
+                      "size":  8161680,
+                      "sha":  "54c842c9d42cb6f436b60bd30280eb298d831b1f610ae4517c4d53cee1c18d99",
+                      "zip":  1705923
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_api_dump.json",
+                      "size":  13848,
+                      "sha":  "9e55221c225dce4b5448bac7dadb7e39fd216f51354dde02e58f950f4a0dd80b",
+                      "zip":  2148
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_crash_diagnostic.dll",
+                      "size":  2890128,
+                      "sha":  "718aca3c8f968cea437f05551a12bc74d99756e785426cddf864961da8b331ed",
+                      "zip":  831050
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_crash_diagnostic.json",
+                      "size":  23055,
+                      "sha":  "578bde354874789671dee1a96468c965619c9f3ba16cfa65f850e81a80674087",
+                      "zip":  3347
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_gfxreconstruct.dll",
+                      "size":  8166288,
+                      "sha":  "5cf6a1e7288e3f7709cbf01d28a5c9a9ef765c90aee4257dfceea73d7539e738",
+                      "zip":  1617264
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_gfxreconstruct.json",
+                      "size":  28099,
+                      "sha":  "71d4e243a2af74874f4f61378bdfe3753cb01ce5eb9b98400d83612bf882a815",
+                      "zip":  4676
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_khronos_profiles.dll",
+                      "size":  1485200,
+                      "sha":  "de05edc4e8a7e3cb7782330f26f9f0e2962c9983f04ade51b9f92e336b25deab",
+                      "zip":  505000
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_khronos_profiles.json",
+                      "size":  66696,
+                      "sha":  "6095c28691757e083a8c1bef3c69ca76a8b5017e21acaf55d1bc7e82221a0fbe",
+                      "zip":  7530
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_khronos_shader_object.dll",
+                      "size":  415632,
+                      "sha":  "06204e065dd238247bd51574ae5fe419406ed1bba6fb347b43fa298ace2e99e4",
+                      "zip":  163888
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_khronos_shader_object.json",
+                      "size":  4455,
+                      "sha":  "18ecafc9a65e1b7af8cd0e36dc936026cdb3aed333c4ea5a7c17d6d9465cfaf4",
+                      "zip":  1041
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_khronos_synchronization2.dll",
+                      "size":  397200,
+                      "sha":  "6537abd403c037f9bac991d7526e982dbd15d981fcb7112c0f3e3bf7869084f1",
+                      "zip":  150865
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Vulkan/Win64/VkLayer_khronos_synchronization2.json",
+                      "size":  1910,
+                      "sha":  "a1e980a24be9a16a826b00c27d61b85ee0e2e17226dc9c4e8eec031879e5f26a",
+                      "zip":  673
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64/WinPixEventRuntime.dll",
+                      "size":  69056,
+                      "sha":  "ab302ae8956aeca2a1ffc1bdc7a07d4c9c95139eb1a8500929ce33f47ae526e4",
+                      "zip":  36035
+                  },
+                  {
+                      "p":  "Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll",
+                      "size":  858144,
+                      "sha":  "a67ee803805fd98b21178c1d5fd633f237eb19f5a070b3bfe272688e8d2a3fc9",
+                      "zip":  431203
+                  },
+                  {
+                      "p":  "Engine/Binaries/Win64/D3D12/x64/D3D12Core.dll",
+                      "size":  5034768,
+                      "sha":  "a423f607cae171e4bf5200e49312be5e06173022a561f9f036c0fb5f251dd656",
+                      "zip":  1881683
+                  },
+                  {
+                      "p":  "Engine/Binaries/Win64/D3D12/x64/d3d12SDKLayers.dll",
+                      "size":  4972816,
+                      "sha":  "95053b742bd6766108be61dc6a7f7bfa74736f7881bfe84e02c208ee047a6146",
+                      "zip":  1982035
+                  },
+                  {
+                      "p":  "Engine/Binaries/Win64/DML/x64/DirectML.dll",
+                      "size":  18538488,
+                      "sha":  "aee8377f606be86f4e1bbf1637287ec13559654160686fe9995424c54be2dee7",
+                      "zip":  9340263
+                  },
+                  {
+                      "p":  "Engine/Binaries/Win64/tbb12.dll",
+                      "size":  342456,
+                      "sha":  "46f55da94b4d9dd31427929e672ae042297ca2fffd15d6ce7ba7d7c7d1b4950c",
+                      "zip":  108886
+                  },
+                  {
+                      "p":  "Engine/Binaries/Win64/tbbmalloc.dll",
+                      "size":  117176,
+                      "sha":  "4b33425ec349e1caba8c36b24a144415d1dec6ef994c68136f5f365e316b0432",
+                      "zip":  53641
+                  },
+                  {
+                      "p":  "Engine/Binaries/Win64/UnrealGame.exe",
+                      "size":  367227320,
+                      "sha":  "4dac7dd8e367431a60c20c4587cd9a20783a26f75a88a771cddfc701459dc8c6",
+                      "zip":  135568650
+                  },
+                  {
+                      "p":  "Engine/Config/StagedBuild_Moonlure.ini",
+                      "size":  3,
+                      "sha":  "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5",
+                      "zip":  23
+                  },
+                  {
+                      "p":  "Engine/Content/Renderer/TessellationTable.bin",
+                      "size":  259568,
+                      "sha":  "edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941",
+                      "zip":  123650
+                  },
+                  {
+                      "p":  "Engine/Content/Slate/Cursor/invisible.cur",
+                      "size":  326,
+                      "sha":  "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1",
+                      "zip":  70
+                  },
+                  {
+                      "p":  "Engine/Extras/Redist/en-us/vc_redist.x64.exe",
+                      "size":  18569648,
+                      "sha":  "ce2c10beabe032368aa8dd0bd93ed056d2fa6808de6a034f00e641dcd38537fb",
+                      "zip":  18314136
+                  },
+                  {
+                      "p":  "Engine/Plugins/NNE/NNERuntimeORT/Binaries/ThirdParty/Onnxruntime/Win64/onnxruntime.dll",
+                      "size":  17339384,
+                      "sha":  "797c74460421729ae0666e17edac61d78ebd8731cdca141b9fda0a6ad7e4688b",
+                      "zip":  6193989
+                  },
+                  {
+                      "p":  "Host a game.bat",
+                      "size":  320,
+                      "sha":  "cd560c353ad0ef9a4507aa980acca3c871e6ba36766f1506841a03dbf681879e",
+                      "zip":  238
+                  },
+                  {
+                      "p":  "Join a friend.bat",
+                      "size":  316,
+                      "sha":  "775d924bc8f2b822ce5624b0bd354ed746ce563976af4dcb9e5ee07ca42f3bba",
+                      "zip":  222
+                  },
+                  {
+                      "p":  "Moonlure.exe",
+                      "size":  174080,
+                      "sha":  "d1af87ca7032ffd0be4c79be56d12315f5cabf358db2ac52c5bcc2bcb755bf22",
+                      "zip":  92861
+                  },
+                  {
+                      "p":  "Moonlure/Content/Paks/global.ucas",
+                      "size":  3860016,
+                      "sha":  "8dd9c8c4625edbfedfc883958c41fbbfa589c4e23f295478e04983af50a21455",
+                      "zip":  1515742
+                  },
+                  {
+                      "p":  "Moonlure/Content/Paks/global.utoc",
+                      "size":  902,
+                      "sha":  "06856a120886c54a242b2943f71a8397a7e772a965f6634016d71d6b1f7a684f",
+                      "zip":  238
+                  },
+                  {
+                      "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
+                      "size":  11618658,
+                      "sha":  "65d2e52a6308f0967fafbea7f23ff7da08ff9c3df016ef2464d405e2fe8edde9",
+                      "zip":  10244193
+                  },
+                  {
+                      "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
+                      "size":  335239040,
+                      "sha":  "da5c196dcf45a742268b45111ba4ba28a93fa152d5be3324c80d9d7acff72213",
+                      "zip":  326933281
+                  },
+                  {
+                      "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
+                      "size":  412450,
+                      "sha":  "1a9aec66422e183a729c32e9f88cdfa3674b4a2f04a5bba0e718242df8e9aa55",
+                      "zip":  240325
+                  },
+                  {
+                      "p":  "NOTICES.txt",
+                      "size":  111,
+                      "sha":  "ba49ae5586f817b36a2772269f71f899cb1f54b5f2720fad951319edd5e140b8",
+                      "zip":  119
+                  },
+                  {
+                      "p":  "READ ME FIRST.txt",
+                      "size":  846,
+                      "sha":  "5b98fd5dab0a78b3e89a6f2aa489251b9d49eec65b4ee1102ecda1c03e862be0",
+                      "zip":  489
+                  }
+              ],
+    "gone":  [
+
+             ],
+    "log":  [
+                {
+                    "version":  "0.1",
+                    "date":  "2026-12-25",
+                    "notes":  [
+                                  "The first version sent to friends"
+                              ]
+                }
+            ]
+}
