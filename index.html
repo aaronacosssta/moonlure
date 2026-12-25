@@ -3,115 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moonlure download</title>
+<title>Moonlure</title>
 <meta name="description" content="Download Moonlure for Windows, or update the copy you already have.">
-<style>
-@font-face{font-family:Story;src:url(story.ttf);font-display:swap}
-@font-face{font-family:Text;src:url(text.ttf);font-display:swap}
-:root{color-scheme:dark;--sky:#2b1d4d;--deep:#1c1236;--trees:#14474f;--ink:#f6efff;--soft:#cbbde6;--lamp:#ffd97a}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--deep);color:var(--ink);font:18px/1.55 Text,"Trebuchet MS",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Story,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
-h1{font-size:clamp(52px,9vw,104px)}
-h2{font-size:clamp(32px,4.4vw,48px)}
-h3{font-size:24px}
-p{margin:0;max-width:60ch}
-a{color:var(--lamp)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.in{width:min(1160px,100%);margin:auto;padding:clamp(40px,6vw,80px) max(5vw,16px)}
-header{position:relative;min-height:min(88vh,800px);display:grid;align-items:end;background:var(--sky) url(img/hero.jpg) 0 40%/auto 125%}
-header::after{content:"";position:absolute;inset:0;background:linear-gradient(#1c123600 25%,#1c1236e6 82%,#1c1236)}
-header .in{position:relative;z-index:1;display:grid;gap:18px;padding-bottom:36px}
-header p{font-size:21px;max-width:24em}
-.go{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
-.b{display:inline-grid;padding:13px 26px;border-radius:12px;text-decoration:none;background:var(--lamp);color:#2a1a06;font-size:21px;line-height:1.25;min-height:44px}
-.b small{font-size:15px}
-.b.two{background:var(--ink);color:#24163f}
-.b:hover{filter:brightness(1.08)}
-.fine{color:var(--soft);font-size:16px}
-.up{background:var(--trees)}
-.up .in{display:grid;gap:28px}
-ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:28px 40px}
-li p{margin-top:6px}
-.pics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:10px;background:var(--deep)}
-figure{margin:0;grid-column:span 2;position:relative}
-figure:nth-child(-n+2){grid-column:span 3}
-img{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
-figcaption{position:absolute;left:10px;bottom:10px;background:#1c1236e0;padding:4px 12px;border-radius:8px;font-size:16px}
-.news{background:var(--sky)}
-.news .in,.play .in{display:grid;gap:24px}
-.news article{display:grid;grid-template-columns:200px 1fr;gap:8px 32px}
-.news ul{margin:0;padding-left:20px}
-.news time{color:var(--soft);font-size:16px}
-footer{color:var(--soft);font-size:16px;border-top:1px solid #ffffff22}
-footer .in{padding-block:24px}
-@media(min-width:1500px){header{background-size:cover}}@media(max-width:700px){header{background-position:50% 40%}figure,figure:nth-child(-n+2){grid-column:1/-1}.news article{grid-template-columns:1fr}.b{width:100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="in">
-  <h1>Moonlure</h1>
-  <p>Hang around a moonlit town with your friends, then head down into the crystal cave together.</p>
-  <div class="go">
-    <a class="b" id="full" href="#new">Download the game<small id="fullsize">For Windows</small></a>
-    <a class="b two" id="patch" href="Update%20Moonlure.bat" download>Update my game<small id="patchsize">Keeps your save</small></a>
+<nav><div class="in"><a class="logo" href="./">Moonlure</a><a href="./" aria-current="page">Download</a><a href="updates.html">Updates</a><a href="./#play">How to play</a></div></nav>
+<header class="hero"><div class="in">
+  <div><h1>Moonlure</h1><p class="say">A cozy moonlit town to share with friends, and a crystal cave full of trouble underneath it.</p></div>
+  <div class="box">
+    <div class="tabs" role="tablist" aria-label="Do you have the game?">
+      <button role="tab" id="t-new" aria-controls="p-new" aria-selected="true">I'm new here</button>
+      <button role="tab" id="t-have" aria-controls="p-have" aria-selected="false">I have the game</button>
+    </div>
+    <div role="tabpanel" id="p-new" aria-labelledby="t-new">
+      <ol><li>Download the game.</li><li>Right-click the zip and choose Extract All.</li><li>Open Moonlure in the new folder.</li></ol>
+      <a class="btn" href="https://github.com/aaronacosssta/moonlure/releases/download/files/Moonlure.zip">Download the game</a>
+      <p class="fine" id="full">For Windows 10 and 11</p>
+    </div>
+    <div role="tabpanel" id="p-have" aria-labelledby="t-have" hidden>
+      <ol><li>Download the updater. You only need it once.</li><li>Put it in your Moonlure folder.</li><li>Close the game and open the updater.</li></ol>
+      <a class="btn" href="Update%20Moonlure.bat" download>Download the updater</a>
+      <p class="fine">It gets only what changed and keeps your save. Next time, just open it again.</p>
+    </div>
   </div>
-  <p class="fine" id="now"></p>
 </div></header>
 
-<section class="up" id="update"><div class="in">
-  <h2>Already have it? Just update</h2>
-  <ol>
-    <li><h3>Get the updater</h3><p>Press “Update my game” above. You only need to do this once.</p></li>
-    <li><h3>Put it in your Moonlure folder</h3><p>That's the folder with Moonlure.exe in it. If you leave the updater somewhere else, it asks you where the game is.</p></li>
-    <li><h3>Close the game and open the updater</h3><p>It downloads only what changed and puts it into your game. Your save and settings stay as they are. Next time, just open it again.</p></li>
-  </ol>
-  <p class="fine">Windows or your browser may warn you, because the game isn't signed yet. In the browser choose Keep. In the Windows box choose More info, then Run anyway.</p>
+<section class="latest"><div class="in">
+  <div><h2 id="lv">Latest version</h2><p id="ld" class="fine"></p><p style="margin-top:14px"><a href="updates.html">See every update</a></p></div>
+  <ul id="ll"><li>See the Updates page for what's in the game.</li></ul>
 </div></section>
 
-<section class="pics" aria-label="Pictures from the game">
-  <figure><img src="img/cave.jpg" alt="A wizard in a cake hat in front of a purple crystal cave" loading="lazy"><figcaption>The crystal cave</figcaption></figure>
-  <figure><img src="img/friends.jpg" alt="Two rows of characters in different hats and robes" loading="lazy"><figcaption>Dress up however you like</figcaption></figure>
-  <figure><img src="img/street.jpg" alt="Shops with lit windows on a street by the sea" loading="lazy"><figcaption>Shops by the sea</figcaption></figure>
-  <figure><img src="img/split.jpg" alt="Two players on one screen, one above the other" loading="lazy"><figcaption>Split screen for up to four</figcaption></figure>
-  <figure><img src="img/shop.jpg" alt="Inside the potion shop, with glowing bottles" loading="lazy"><figcaption>The potion shop</figcaption></figure>
+<section class="shots" aria-label="Pictures from the game">
+  <figure><img src="img/cave.jpg" alt="A wizard in a cake hat in front of a purple crystal cave" loading="lazy"><figcaption>Go down into the crystal cave</figcaption></figure>
+  <figure><img src="img/shop.jpg" alt="Inside the potion shop, with glowing bottles" loading="lazy"><figcaption>Brew something at the potion shop</figcaption></figure>
+  <figure><img src="img/street.jpg" alt="Shops with lit windows on a street by the sea" loading="lazy"><figcaption>Shop by the sea</figcaption></figure>
+  <figure><img src="img/split.jpg" alt="Two players on one screen, one above the other" loading="lazy"><figcaption>Share a screen with up to four</figcaption></figure>
+  <figure><img src="img/friends.jpg" alt="Two rows of characters in different hats and robes" loading="lazy"><figcaption>Wear whatever you like</figcaption></figure>
 </section>
 
-<section class="play" id="new"><div class="in">
-  <h2>New here?</h2>
-  <ol>
-    <li><h3>Download and unzip</h3><p>Press “Download the game”, then right-click the zip and choose Extract All.</p></li>
-    <li><h3>Install Radmin VPN</h3><p>It's free, from <a href="https://www.radmin-vpn.com/">radmin-vpn.com</a>. Join the host's network with the name and password they give you.</p></li>
-    <li><h3>Join a friend</h3><p>When they're hosting, open “Join a friend” in the game folder and type the number they send you.</p></li>
-  </ol>
-  <p class="fine">Everyone needs the same version to play together. Can't get in? Open the updater first.</p>
+<section class="play" id="play"><div class="in">
+  <h2>Play with friends</h2>
+  <div class="two">
+    <div><h3>Join someone</h3><ol><li>Install <a href="https://www.radmin-vpn.com/">Radmin VPN</a>. It's free.</li><li>Join the host's network with the name and password they give you.</li><li>When they're hosting, open "Join a friend" in the game folder and type their number.</li></ol></div>
+    <div><h3>Host a game</h3><ol><li>Turn on Radmin VPN. Your number is at the top and starts with 26.</li><li>Open "Host a game" in the game folder. If Windows asks about the firewall, choose Allow.</li><li>Send your number to your friends.</li></ol></div>
+    <div><h3>Can't get in?</h3><p style="margin-top:12px">Everyone needs the same version, so open the updater first. Then check that Radmin VPN is on and the host is in the game.</p></div>
+    <div><h3>Windows shows a warning?</h3><p style="margin-top:12px">The game isn't signed yet, so Windows doesn't know it. In your browser choose Keep. In the Windows box choose More info, then Run anyway.</p></div>
+  </div>
 </div></section>
-
-<section class="news"><div class="in">
-  <h2>What's new</h2>
-  <div id="log" style="display:grid;gap:28px"><p>The list of updates couldn't load. Try refreshing the page.</p></div>
-</div></section>
-
-<footer><div class="in">Moonlure is still being made. Windows 10 or 11, 64-bit.</div></footer>
-
-<script>
-{
-  const $ = id => document.getElementById(id), mb = n => Math.ceil(n / 1048576) + ' MB';
-  const el = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; return e; };
-  const day = d => new Date(d + 'T12:00').toLocaleDateString(undefined, {year: 'numeric', month: 'long', day: 'numeric'});
-  fetch('manifest.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : Promise.reject()).then(m => {
-    if (/^https:\/\//.test(m.base)) $('full').href = m.base + 'Moonlure.zip';
-    if (m.full) $('fullsize').textContent = 'For Windows, ' + mb(m.full);
-    if (m.log.length > 1 && m.update) $('patchsize').textContent = 'About ' + mb(m.update) + ', keeps your save';
-    $('now').textContent = 'Newest version: ' + m.version + ', ' + day(m.date);
-    $('log').replaceChildren(...m.log.map(v => {
-      const a = el('article'), h = el('div'), u = el('ul'), t = el('time', day(v.date)); t.dateTime = v.date;
-      h.append(el('h3', 'Version ' + v.version), t); u.append(...v.notes.map(n => el('li', n))); a.append(h, u); return a;
-    }));
-  }).catch(() => {});
-}
-</script>
+<footer><div class="in"><span>Moonlure is still being made.</span><a href="updates.html">Updates</a><a href="./#play">How to play</a></div></footer>
+<script src="site.js"></script>
 </body>
 </html>
