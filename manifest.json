@@ -1,15 +1,15 @@
 {
-    "version":  "0.3",
+    "version":  "0.4",
     "date":  "2026-12-25",
     "notes":  [
-                  "Land a full combo and enemies and bosses stumble",
-                  "Daggers are held backwards, with a low thief stance",
-                  "The hotbar shows pictures of your real weapons",
-                  "Player characters have their old faces back"
+                  "There\u0027s a main menu now, with three save files",
+                  "Wickle runs the perk stall down in the caves",
+                  "You can double jump, if you get lucky",
+                  "Every perk is carved into a glowing totem"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  552903400,
-    "update":  367583330,
+    "full":  554292862,
+    "update":  368973631,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -205,21 +205,21 @@
                   },
                   {
                       "p":  "Host a game.bat",
-                      "size":  320,
-                      "sha":  "cd560c353ad0ef9a4507aa980acca3c871e6ba36766f1506841a03dbf681879e",
-                      "zip":  238
+                      "size":  923,
+                      "sha":  "5f0b5dbccd55b561101874b8e47fee210308c3144dadf973157f12f544fc521a",
+                      "zip":  531
                   },
                   {
                       "p":  "Join a friend.bat",
-                      "size":  316,
-                      "sha":  "775d924bc8f2b822ce5624b0bd354ed746ce563976af4dcb9e5ee07ca42f3bba",
-                      "zip":  222
+                      "size":  775,
+                      "sha":  "101202caa0934e8b2876f665ee2bea297b5923fa89f2f6fd1f58ec396e7bd880",
+                      "zip":  451
                   },
                   {
                       "p":  "Moonlure.exe",
-                      "size":  305664,
-                      "sha":  "c8befb0ba5475f552d7a17e52c2b08bdd35557538052553d23fd9440e0f90731",
-                      "zip":  300253
+                      "size":  161792,
+                      "sha":  "0a1dacad495078d3bccfdebe0d03ddc5be11e1bfe3ad60457da35039e333085e",
+                      "zip":  156263
                   },
                   {
                       "p":  "Moonlure/Content/Paks/global.ucas",
@@ -235,21 +235,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11626854,
-                      "sha":  "554ce5e8e13c56f8fb029bf1f1755666b49f392a428aa69d31cdc2e8f07df643",
-                      "zip":  10253985
+                      "size":  11635100,
+                      "sha":  "40757d9af8cdb776b7d6217dd9c41daf990449c63051f8f858471d2fd6ff7519",
+                      "zip":  10259448
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  365933424,
-                      "sha":  "35d239dbc3807e9c8748c127eaf392ea98e3ad6641e017b7b53e525a3e717b0e",
-                      "zip":  356753630
+                      "size":  367470144,
+                      "sha":  "b09a40fd4ea2ede42d4303090d40b8cce0c9433041295b16a6d118c521720eb1",
+                      "zip":  358278844
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  479108,
-                      "sha":  "5c5e15ad64cd7bd315d8dd342c20de7dcab7856a6fd59006ea5e4fc1341da8b3",
-                      "zip":  275462
+                      "size":  481829,
+                      "sha":  "096d7e7d1adc888dca132bc8169618dea9f94b75920d3565f40d22b5698316b3",
+                      "zip":  277066
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -264,16 +264,32 @@
                       "zip":  119
                   },
                   {
+                      "p":  "Play Moonlure.bat",
+                      "size":  571,
+                      "sha":  "1b6d6f67ddc8d533b3b00f635a0aa86f8cdc5bd01b9ed28a3eb2532be16edf8a",
+                      "zip":  363
+                  },
+                  {
                       "p":  "READ ME FIRST.txt",
-                      "size":  846,
-                      "sha":  "5b98fd5dab0a78b3e89a6f2aa489251b9d49eec65b4ee1102ecda1c03e862be0",
-                      "zip":  489
+                      "size":  1322,
+                      "sha":  "c69fbd02e55fa3150daa80bcd57ed8194aa817815c2b973eabdb39395b619166",
+                      "zip":  665
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.4",
+                    "date":  "2026-12-25",
+                    "notes":  [
+                                  "There\u0027s a main menu now, with three save files",
+                                  "Wickle runs the perk stall down in the caves",
+                                  "You can double jump, if you get lucky",
+                                  "Every perk is carved into a glowing totem"
+                              ]
+                },
                 {
                     "version":  "0.3",
                     "date":  "2026-12-25",
