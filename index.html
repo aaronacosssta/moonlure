@@ -11,15 +11,42 @@
 <meta property="og:description" content="A cozy moonlit town to share with friends, and a crystal cave full of trouble underneath it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aaronacosssta.github.io/moonlure/">
-<meta property="og:image" content="https://aaronacosssta.github.io/moonlure/img/moonlure.png">
-<meta name="theme-color" content="#6a3fa8">
+<meta property="og:image" content="https://aaronacosssta.github.io/moonlure/img/campfire.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b1d52">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<nav><div class="in"><a class="logo" href="./">Moonlure</a><a href="./" aria-current="page">Download</a><a href="updates.html">Updates</a><a href="./#play">How to play</a></div></nav>
-<header class="hero"><div class="in">
-  <div><h1>Moonlure</h1><p class="say">A cozy moonlit town to share with friends, and a crystal cave full of trouble underneath it.</p></div>
+<body class="home">
+<nav><div class="in"><a class="logo" href="./">Moonlure</a><a href="./#get">Download</a><a href="./#play">Play together</a><a href="updates.html">Updates</a></div></nav>
+
+<header class="hero">
+  <picture><source media="(max-width:760px)" srcset="img/campfire-tall.jpg"><img src="img/campfire.jpg" alt="A raven, a rabbit, a frog and a wolf in robes and hats around a campfire, with a moonlit town and castle behind them" width="2200" height="1240" fetchpriority="high"></picture>
+  <div class="in"><div class="words">
+    <h1>Moonlure</h1>
+    <p class="say">A cozy moonlit town to share with friends, and a crystal cave full of trouble underneath it.</p>
+    <p class="go"><a class="btn" href="https://github.com/aaronacosssta/moonlure/releases/download/files/Moonlure.zip">Download the game</a><a class="btn quiet" href="#update">Update my copy</a></p>
+    <p class="fine" id="full">For Windows 10 and 11</p>
+  </div></div>
+</header>
+
+<main>
+<section class="story"><div class="in">
+  <figure class="wide"><img src="img/cave.jpg" alt="Four friends standing among glowing purple crystals in a cave" width="1600" height="900" loading="lazy">
+    <figcaption><h2>Go down together</h2><p>Fight through waves of enemies and beat the guardian to reach the next camp. The deeper you go, the worse it gets.</p></figcaption></figure>
+  <figure><img src="img/wickle.jpg" alt="Wickle the shopkeeper beside his lantern-lit stall" width="1200" height="900" loading="lazy">
+    <figcaption><h2>Meet Wickle</h2><p>He sells perks between caves. Double jump, life steal, longer legs. You only get one per stall, so pick well.</p></figcaption></figure>
+  <figure><img src="img/outfits.jpg" alt="Seven players in different outfits, including a hot dog and a bee" width="1200" height="900" loading="lazy">
+    <figcaption><h2>Dress like a hot dog</h2><p>Or a bee. Or a wizard with a solar system for a hat. Everything is bought with moondrops you earn by playing.</p></figcaption></figure>
+</div></section>
+
+<section class="latest"><div class="in">
+  <div><p class="fine" id="ld"></p><h2 id="lv">What's new</h2><p id="la"></p></div>
+  <div><ul id="ll"><li>The Updates page has everything we've added so far.</li></ul><p class="more"><a href="updates.html">Read all the updates</a></p></div>
+</div></section>
+
+<section class="get" id="get"><span id="update"></span><div class="in">
   <div class="box">
+    <h2>Get the game</h2>
     <div class="tabs" role="tablist" aria-label="Do you have the game?">
       <button role="tab" id="t-new" aria-controls="p-new" aria-selected="true">I'm new here</button>
       <button role="tab" id="t-have" aria-controls="p-have" aria-selected="false">I have the game</button>
@@ -28,7 +55,7 @@
     <div role="tabpanel" id="p-new" aria-labelledby="t-new">
       <ol><li>Download the game.</li><li>Right-click the zip and choose Extract All.</li><li>Open Moonlure in the new folder.</li></ol>
       <a class="btn" href="https://github.com/aaronacosssta/moonlure/releases/download/files/Moonlure.zip">Download the game</a>
-      <p class="fine" id="full">For Windows 10 and 11</p>
+      <p class="fine">Windows might warn you, because the game isn't signed yet. In your browser choose Keep. In the Windows box choose More info, then Run anyway.</p>
     </div>
     <div role="tabpanel" id="p-have" aria-labelledby="t-have" hidden>
       <ol><li>Download the updater. You only need it once.</li><li>Put it in your Moonlure folder.</li><li>Close the game and open the updater.</li></ol>
@@ -37,31 +64,19 @@
     </div>
     </div>
   </div>
-</div></header>
-
-<section class="latest"><div class="in">
-  <div><h2 id="lv">Latest version</h2><p id="ld" class="fine"></p><p style="margin-top:14px"><a href="updates.html">See every update</a></p></div>
-  <ul id="ll"><li>See the Updates page for what's in the game.</li></ul>
 </div></section>
-
-<section class="shots" aria-label="Pictures from the game">
-  <figure><img src="img/cave.jpg" alt="A wizard in a cake hat in front of a purple crystal cave" loading="lazy"><figcaption>Go down into the crystal cave</figcaption></figure>
-  <figure><img src="img/shop.jpg" alt="Inside the potion shop, with glowing bottles" loading="lazy"><figcaption>Brew something at the potion shop</figcaption></figure>
-  <figure><img src="img/street.jpg" alt="Shops with lit windows on a street by the sea" loading="lazy"><figcaption>Shop by the sea</figcaption></figure>
-  <figure><img src="img/split.jpg" alt="Two players on one screen, one above the other" loading="lazy"><figcaption>Share a screen with up to four</figcaption></figure>
-  <figure><img src="img/friends.jpg" alt="Two rows of characters in different hats and robes" loading="lazy"><figcaption>Wear whatever you like</figcaption></figure>
-</section>
 
 <section class="play" id="play"><div class="in">
-  <h2>Play with friends</h2>
+  <h2>Play together</h2>
+  <p class="intro">Up to four of you can share one screen. To play from different homes, everyone needs Radmin VPN, which is free.</p>
   <div class="two">
-    <div><h3>Join someone</h3><ol><li>Install <a href="https://www.radmin-vpn.com/">Radmin VPN</a>. It's free.</li><li>Join the host's network with the name and password they give you.</li><li>When they're hosting, open "Join a friend" in the game folder and type their number.</li></ol></div>
+    <div><h3>Join a friend</h3><ol><li>Install <a href="https://www.radmin-vpn.com/">Radmin VPN</a>.</li><li>Join their network with the name and password they give you.</li><li>Once they're hosting, open "Join a friend" in the game folder and type their number.</li></ol></div>
     <div><h3>Host a game</h3><ol><li>Turn on Radmin VPN. Your number is at the top and starts with 26.</li><li>Open "Host a game" in the game folder. If Windows asks about the firewall, choose Allow.</li><li>Send your number to your friends.</li></ol></div>
-    <div><h3>Can't get in?</h3><p style="margin-top:12px">Everyone needs the same version, so open the updater first. Then check that Radmin VPN is on and the host is in the game.</p></div>
-    <div><h3>Windows shows a warning?</h3><p style="margin-top:12px">The game isn't signed yet, so Windows doesn't know it. In your browser choose Keep. In the Windows box choose More info, then Run anyway.</p></div>
   </div>
+  <p class="stuck"><strong>Can't get in?</strong> Everyone needs the same version, so run the updater first. Then check that Radmin VPN is on and the host is already in the game.</p>
 </div></section>
-<footer><div class="in"><span>Moonlure is still being made.</span><a href="updates.html">Updates</a><a href="./#play">How to play</a></div></footer>
+</main>
+<footer><div class="in"><span>Moonlure is still being made. These pictures use models from the game.</span><a href="updates.html">Updates</a><a href="./#play">Play together</a></div></footer>
 <script src="site.js"></script>
 </body>
 </html>
