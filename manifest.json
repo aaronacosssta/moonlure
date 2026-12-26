@@ -1,15 +1,15 @@
 {
-    "version":  "0.7",
+    "version":  "0.8",
     "date":  "2026-12-26",
     "notes":  [
-                  "An opening for new games, and you land on a moonbeam",
-                  "Two scenes in the lighthouse, starring you and your friends",
-                  "Rain, and windows you can actually look out of",
-                  "Slimes splat, ghosts poof, and every attack got new effects"
+                  "Fishing is a proper fight, and you can watch the fish try to escape",
+                  "Fish go in your bag, so you can show them off, store them or put them in a tank",
+                  "Aquariums with swaying plants, bubbles and moving light",
+                  "Enemies and bosses wind up and swing like they mean it"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  625051003,
-    "update":  439573499,
+    "full":  625921888,
+    "update":  440444384,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -236,20 +236,20 @@
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
                       "size":  11657636,
-                      "sha":  "5ca412a0558836a388720ada19e26fcc79b1bfb5e32c79746cd7a05181cd0d7c",
-                      "zip":  10282511
+                      "sha":  "102cb263dab7b1cdc4ae073816ba34aaf0845ccab7deb30acd29e481f4f9f45c",
+                      "zip":  10283218
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  440294368,
-                      "sha":  "7d39e7aa3d67fd38b115599d3a790ba2e457485f20aa12ec41b2c47b47a6446d",
-                      "zip":  428930724
+                      "size":  441208048,
+                      "sha":  "1ee7f7a9574413624994fcb4dbbd476b4012d1864876fbb5ad23407866c07126",
+                      "zip":  429800099
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  628382,
-                      "sha":  "ad01e2f62a60d2d6d21cbcebe26c443f137297e74b5404b528f6eb79dba50001",
-                      "zip":  360264
+                      "size":  630375,
+                      "sha":  "5becf47a5179301179c99e872a4da6f89084da877bd0437611cc21e422785e3c",
+                      "zip":  361067
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -280,6 +280,16 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.8",
+                    "date":  "2026-12-26",
+                    "notes":  [
+                                  "Fishing is a proper fight, and you can watch the fish try to escape",
+                                  "Fish go in your bag, so you can show them off, store them or put them in a tank",
+                                  "Aquariums with swaying plants, bubbles and moving light",
+                                  "Enemies and bosses wind up and swing like they mean it"
+                              ]
+                },
                 {
                     "version":  "0.7",
                     "date":  "2026-12-26",
