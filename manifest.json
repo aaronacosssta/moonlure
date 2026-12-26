@@ -1,13 +1,15 @@
 {
-    "version":  "0.6.1",
-    "date":  "2026-12-25",
+    "version":  "0.7",
+    "date":  "2026-12-26",
     "notes":  [
-                  "The town isn\u0027t buried in fog anymore",
-                  "Everything else is the same as 0.6"
+                  "An opening for new games, and you land on a moonbeam",
+                  "Two scenes in the lighthouse, starring you and your friends",
+                  "Rain, and windows you can actually look out of",
+                  "Slimes splat, ghosts poof, and every attack got new effects"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  622554390,
-    "update":  437076886,
+    "full":  625051003,
+    "update":  439573499,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -233,21 +235,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11659684,
-                      "sha":  "f44ad64d3786e4dbd05706c6284a4f154ebb6e63c9178c5daa355db6446a978b",
-                      "zip":  10283695
+                      "size":  11657636,
+                      "sha":  "5ca412a0558836a388720ada19e26fcc79b1bfb5e32c79746cd7a05181cd0d7c",
+                      "zip":  10282511
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  437704800,
-                      "sha":  "99ee35837e1d299e294ed27406afdfef282856efa23a655455440adca7daa6d4",
-                      "zip":  426436245
+                      "size":  440294368,
+                      "sha":  "7d39e7aa3d67fd38b115599d3a790ba2e457485f20aa12ec41b2c47b47a6446d",
+                      "zip":  428930724
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  623687,
-                      "sha":  "7e96dabcfc82107d3c951731745f6d545213b82a01da533bb752753dc9dc88fa",
-                      "zip":  356946
+                      "size":  628382,
+                      "sha":  "ad01e2f62a60d2d6d21cbcebe26c443f137297e74b5404b528f6eb79dba50001",
+                      "zip":  360264
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -278,6 +280,16 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.7",
+                    "date":  "2026-12-26",
+                    "notes":  [
+                                  "An opening for new games, and you land on a moonbeam",
+                                  "Two scenes in the lighthouse, starring you and your friends",
+                                  "Rain, and windows you can actually look out of",
+                                  "Slimes splat, ghosts poof, and every attack got new effects"
+                              ]
+                },
                 {
                     "version":  "0.6.1",
                     "date":  "2026-12-25",
