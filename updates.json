@@ -1,5 +1,32 @@
 [
   {
+    "version": "0.8",
+    "date": "2026-12-26",
+    "name": "The big one that got away",
+    "about": "Fishing got a complete do-over. The fish fights back now, you can see it doing it, and when you win you get to hold the thing up like you've just won a trophy.",
+    "top": [
+      "Fishing is a proper fight, and you can watch the fish try to escape",
+      "Fish go in your bag, so you can show them off, store them or put them in a tank",
+      "Aquariums with swaying plants, bubbles and moving light",
+      "Enemies and bosses wind up and swing like they mean it"
+    ],
+    "added": [
+      "Hooked fish run left, run right and jump clear out of the water. Lean against them to wear them out, and let go of the reel when they jump.",
+      "A Fish page in your bag. Pick one and hold it up for everybody to see.",
+      "Room for fish in your chest at home, next to the tank.",
+      "Plants, bubbles and rippling light in the aquarium and in your fish tank at home. The fish wag their tails now, too."
+    ],
+    "changed": [
+      "The fishing screen is new. One big word tells you what to do.",
+      "The aquarium takes a fish out of your bag now. If you were already playing, you get one of every kind you've caught that isn't in a tank yet.",
+      "Enemies have attack animations, and every boss moves to match the attack it's doing.",
+      "The red ring on the ground is a spinning ritual circle with sparks, and its lines open and close.",
+      "The walkway around the top of the lighthouse is wider, so there's room for all of you.",
+      "You can sit down at the end of the fishing deck again, and the middle of town no longer asks if you'd like to cast a line."
+    ],
+    "removed": []
+  },
+  {
     "version": "0.7",
     "date": "2026-12-26",
     "name": "Somebody's up in the lighthouse",
