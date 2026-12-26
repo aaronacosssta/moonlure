@@ -1,15 +1,14 @@
 {
-    "version":  "0.5",
+    "version":  "0.5.1",
     "date":  "2026-12-25",
     "notes":  [
-                  "Every enemy and boss was remodeled, and they move like they mean it",
-                  "Perk tablets are real stone now, and they get dealt like cards",
-                  "New sounds and music all over the place",
-                  "Chunkier, lower-poly wizards"
+                  "Every enemy and boss has a new body",
+                  "They walk, crawl and hop differently now",
+                  "Slimes drag themselves around by the arm"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  575639703,
-    "update":  390162199,
+    "full":  576849569,
+    "update":  391372065,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -235,21 +234,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11643296,
-                      "sha":  "e9732d16d6988cee5a18f397adadaffdc2d13c1db4755ac5497cca1a3b89cde3",
-                      "zip":  10269334
+                      "size":  11645344,
+                      "sha":  "feb2610086d045b302937a89e168c98bb7003e396ff7751eae1099b51f4e6f30",
+                      "zip":  10270801
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  389115488,
-                      "sha":  "85b8ad7d331fab8d18b70a6afc4da4d1644978abd7b7af003932c34fb9191b74",
-                      "zip":  379592236
+                      "size":  390353200,
+                      "sha":  "d13cf648744ff32504613eedf6ff17038ad96321d8c0f14ca8d8e292cb1668fa",
+                      "zip":  380797646
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  523484,
-                      "sha":  "8a8a740f0c7d82d92e88b23429713de7d27ac2604f0e2492def598ccfd6fb9e0",
-                      "zip":  300629
+                      "size":  527640,
+                      "sha":  "e291131e23e66f2db702f9792a6ce5f262288be7ab490e7fc931758c015d15ad",
+                      "zip":  303618
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -280,6 +279,15 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.5.1",
+                    "date":  "2026-12-25",
+                    "notes":  [
+                                  "Every enemy and boss has a new body",
+                                  "They walk, crawl and hop differently now",
+                                  "Slimes drag themselves around by the arm"
+                              ]
+                },
                 {
                     "version":  "0.5",
                     "date":  "2026-12-25",
