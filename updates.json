@@ -1,5 +1,35 @@
 [
   {
+    "version": "0.6",
+    "date": "2026-12-25",
+    "name": "The old man in the lighthouse",
+    "about": "There's a lighthouse on the island now, and somebody lives in it. Go say hello to Captain Dante. Bring a friend, and maybe some tissues. The town got bigger too, and there's finally a place to get a drink.",
+    "top": [
+      "Captain Dante's story, in five chapters",
+      "An aquarium that fills up with the fish you catch",
+      "The Tipsy Newt, a tavern with food, ale and bad decisions",
+      "Decorate your own home, piece by piece"
+    ],
+    "added": [
+      "Captain Dante, who has been alone in his lighthouse for a very long time. Climb up, listen, and find out what he was locked up for.",
+      "An aquarium. Show it what you caught and it swims around in the big tanks for everybody.",
+      "A diving bell that goes down to somewhere very blue.",
+      "Four more fishing rods. Some you buy with moondrops, some you're given.",
+      "The Tipsy Newt. Grab a seat, order something, and the waiter brings it over. The ale does what ale does.",
+      "A home editor. Buy furniture, put it where you like, turn it, move it, or take it all back.",
+      "Villagers have homes and things to do all day now.",
+      "Puzzles, keys and locked vaults in the caves.",
+      "Riddles. They're hard. You've been warned.",
+      "You can share a cigarette with a friend."
+    ],
+    "changed": [
+      "You can fish anywhere near water, not just off the dock.",
+      "The town is bigger, and the map has a lot more on it. Your friends show up on it too.",
+      "Voices echo in the caves and sound close and quiet indoors."
+    ],
+    "removed": []
+  },
+  {
     "version": "0.5.1",
     "date": "2026-12-25",
     "name": "The new monsters, for real this time",
