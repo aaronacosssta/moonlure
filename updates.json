@@ -1,24 +1,42 @@
 [
   {
-    "version": "0.5",
+    "version": "0.5.1",
     "date": "2026-12-25",
-    "name": "Bigger, meaner, squishier",
-    "about": "Every enemy and boss has a new body and a new way of getting to you. The perk totems are back to being stone tablets, and now they get dealt to you like cards.",
+    "name": "The new monsters, for real this time",
+    "about": "We said 0.5 had new enemies. It didn't. The old ones got packed by mistake. Sorry about that! Here are the real ones.",
     "top": [
-      "Every enemy and boss was remodeled, and they move like they mean it",
-      "Perk tablets are real stone now, and they get dealt like cards",
-      "New sounds and music all over the place",
-      "Chunkier, lower-poly wizards"
+      "Every enemy and boss has a new body",
+      "They walk, crawl and hop differently now",
+      "Slimes drag themselves around by the arm"
     ],
     "added": [
       "Slimes throw out an arm, grab the floor and haul themselves along. It's slow. It's also kind of gross.",
+      "New bodies for every enemy and all five bosses."
+    ],
+    "changed": [
+      "Slimes stopped sinking into the floor.",
+      "Enemies keep their feet on the ground on slopes and bumps."
+    ],
+    "removed": []
+  },
+  {
+    "version": "0.5",
+    "date": "2026-12-25",
+    "name": "Dealt a good hand",
+    "about": "The perk totems are back to being stone tablets, and now they get dealt to you like cards. There's new music and a dreamier main menu too.",
+    "top": [
+      "Perk tablets are real stone now, and they get dealt like cards",
+      "New sounds and music all over the place",
+      "Chunkier, lower-poly wizards",
+      "A ring of runes that shows where the next hit is coming from"
+    ],
+    "added": [
       "New music for the areas and shops that didn't have their own.",
       "A ring of runes around your head that shows where the next hit is coming from.",
       "A dreamier main menu, with things floating by while you pick.",
       "Settings are sorted into categories, and your character hangs out next to them."
     ],
     "changed": [
-      "Slimes stopped sinking into the floor.",
       "The perk tablets are cracked, glowing stone. The one you're on lifts up a little.",
       "Enemies now keep up with your permanent upgrades. Once a run starts, they grow along with your temporary ones too.",
       "Players and Wickle have simpler, chunkier shapes. Same faces, though.",
