@@ -1,5 +1,34 @@
 [
   {
+    "version": "0.7",
+    "date": "2026-12-26",
+    "name": "Somebody's up in the lighthouse",
+    "about": "New games open with a proper intro now, and the first climb up the lighthouse is something you should do with friends. Also the king is back on his throne. 0.6 dropped him under the castle floor. We're so sorry, your majesty.",
+    "top": [
+      "An opening for new games, and you land on a moonbeam",
+      "Two scenes in the lighthouse, starring you and your friends",
+      "Rain, and windows you can actually look out of",
+      "Slimes splat, ghosts poof, and every attack got new effects"
+    ],
+    "added": [
+      "A short opening when you start a new game. Loading an old one drops you in on a beam of moonlight.",
+      "The first time you climb the lighthouse, you and whoever's with you get a little scene on the stairs, and then another one at the top. Everybody sees their own wizard go first.",
+      "It rains after that, until somebody goes on a run.",
+      "You can see the whole island from the lighthouse windows.",
+      "A save button, and a button back to the main menu. Both are in the settings.",
+      "Ghosts vanish in a little puff instead of falling over. Slimes go splat."
+    ],
+    "changed": [
+      "The king stays on his throne, always. If you couldn't start the story in 0.6, you can now.",
+      "Sword swings, spells, hits and shockwaves are solid 3D shapes that crumble away.",
+      "Slimes glide along like slimes. No more arms, no more flying leaps.",
+      "The danger warning is a glowing ring of light around your head.",
+      "The D-pad menu is cleaner. Down on the D-pad steps through the camera distances and first person, and the button on the left only opens your inventory now.",
+      "Menus bounce a bit more."
+    ],
+    "removed": []
+  },
+  {
     "version": "0.6.1",
     "date": "2026-12-25",
     "name": "Who left the fog machine on",
