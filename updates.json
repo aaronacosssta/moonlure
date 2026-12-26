@@ -1,5 +1,20 @@
 [
   {
+    "version": "0.6.1",
+    "date": "2026-12-25",
+    "name": "Who left the fog machine on",
+    "about": "0.6 buried the whole town in fog, so you couldn't see any of the new stuff. Sorry! It's gone now.",
+    "top": [
+      "The town isn't buried in fog anymore",
+      "Everything else is the same as 0.6"
+    ],
+    "added": [],
+    "changed": [
+      "The fog in town is back to how it was before 0.6."
+    ],
+    "removed": []
+  },
+  {
     "version": "0.6",
     "date": "2026-12-25",
     "name": "The old man in the lighthouse",
