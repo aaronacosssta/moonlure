@@ -1,14 +1,15 @@
 {
-    "version":  "0.5.1",
+    "version":  "0.6",
     "date":  "2026-12-25",
     "notes":  [
-                  "Every enemy and boss has a new body",
-                  "They walk, crawl and hop differently now",
-                  "Slimes drag themselves around by the arm"
+                  "Captain Dante\u0027s story, in five chapters",
+                  "An aquarium that fills up with the fish you catch",
+                  "The Tipsy Newt, a tavern with food, ale and bad decisions",
+                  "Decorate your own home, piece by piece"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  576849569,
-    "update":  391372065,
+    "full":  622554096,
+    "update":  437076592,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -234,21 +235,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11645344,
-                      "sha":  "feb2610086d045b302937a89e168c98bb7003e396ff7751eae1099b51f4e6f30",
-                      "zip":  10270801
+                      "size":  11659684,
+                      "sha":  "6a1f1a2ce300553beab63e9edf959f055e443d7ada4a16ff2afc5911d5a272a1",
+                      "zip":  10283697
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  390353200,
-                      "sha":  "d13cf648744ff32504613eedf6ff17038ad96321d8c0f14ca8d8e292cb1668fa",
-                      "zip":  380797646
+                      "size":  437704816,
+                      "sha":  "2433b6a272dea1585cf08d15c809daa03442fa7c0d63f08d9bdbfa26c896697a",
+                      "zip":  426435881
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  527640,
-                      "sha":  "e291131e23e66f2db702f9792a6ce5f262288be7ab490e7fc931758c015d15ad",
-                      "zip":  303618
+                      "size":  623687,
+                      "sha":  "530e164c5f8c5daf42469f5932ea39b20127a71c055448fbbf16ca4038b450cf",
+                      "zip":  357014
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -279,6 +280,16 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.6",
+                    "date":  "2026-12-25",
+                    "notes":  [
+                                  "Captain Dante\u0027s story, in five chapters",
+                                  "An aquarium that fills up with the fish you catch",
+                                  "The Tipsy Newt, a tavern with food, ale and bad decisions",
+                                  "Decorate your own home, piece by piece"
+                              ]
+                },
                 {
                     "version":  "0.5.1",
                     "date":  "2026-12-25",
