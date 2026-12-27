@@ -1,12 +1,12 @@
 {
-    "version":  "0.10.1",
+    "version":  "0.10.1.1",
     "date":  "2026-12-27",
     "notes":  [
-                  "You can pick your class with a controller now"
+                  "You can climb the wizard\u0027s tower now"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  657499520,
-    "update":  461726402,
+    "full":  657496578,
+    "update":  472018974,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -233,20 +233,20 @@
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
                       "size":  11671980,
-                      "sha":  "b10a00219fe7ba77dbd7908779fa1d711a69b0f73ea136fa56646e95d1a11150",
-                      "zip":  10295514
+                      "sha":  "a8b0c0ed2d6d17745d1c2e838d308a1e1c2bf49cdca3c4d02839716265775715",
+                      "zip":  10295511
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  474005952,
-                      "sha":  "8ab2578237757f956022e95b0d0e81ad73e922f764157fd7b807bac8ec1de015",
-                      "zip":  461318306
+                      "size":  474003904,
+                      "sha":  "b290f6e3fa23a734f9721cebc5ecb6a00fb99f6a4f68627c7b46c37ba0ee04de",
+                      "zip":  461315376
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
                       "size":  702725,
-                      "sha":  "06f2a3b65ca676c500f052e13139eb564ea5601aa5ce70b049747ea56db2f762",
-                      "zip":  400189
+                      "sha":  "54c8725efd200200bdbf65c73f67f4fb1d6c01f66c26f45a007860134ed8cc0a",
+                      "zip":  400179
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -275,14 +275,21 @@
                   {
                       "p":  "TalkEars.exe",
                       "size":  15872,
-                      "sha":  "0bda9a262332b5b5ff06acd2e365432ba536d7cc8e966f13b9579684733805bc",
-                      "zip":  7907
+                      "sha":  "cfbcc07feee6d36fc1dd9c60319c29e5846a62878f4b432481ab880abba692fd",
+                      "zip":  7908
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.10.1.1",
+                    "date":  "2026-12-27",
+                    "notes":  [
+                                  "You can climb the wizard\u0027s tower now"
+                              ]
+                },
                 {
                     "version":  "0.10.1",
                     "date":  "2026-12-27",
