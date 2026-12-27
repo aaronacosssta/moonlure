@@ -1,4 +1,5 @@
 [
+{"version": "0.10.1.1", "date": "2026-12-27", "name": "Mind your head", "about": "A small fix for the wizard's tower.", "top": ["You can climb the wizard's tower now"], "added": [], "changed": ["Nothing blocks the stairs in the wizard's tower any more."], "removed": []},
 {"version": "0.10.1", "date": "2026-12-27", "name": "Pick a class, any class", "about": "A small fix for controllers.", "top": ["You can pick your class with a controller now"], "added": [], "changed": ["Left and right on the class page choose your class."], "removed": []},
   {
     "version": "0.10",
