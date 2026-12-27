@@ -1,15 +1,15 @@
 {
-    "version":  "0.8",
+    "version":  "0.9",
     "date":  "2026-12-26",
     "notes":  [
-                  "Fishing is a proper fight, and you can watch the fish try to escape",
-                  "Fish go in your bag, so you can show them off, store them or put them in a tank",
-                  "Aquariums with swaying plants, bubbles and moving light",
-                  "Enemies and bosses wind up and swing like they mean it"
+                  "Your characters float around the main menu, and any of them can play alone or with friends",
+                  "Magic: learn spells and cast them with your left hand",
+                  "Every main story is open from the start",
+                  "A big, clear talking box that waits for you"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  625921888,
-    "update":  440444384,
+    "full":  629474933,
+    "update":  443997429,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -235,21 +235,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11657636,
-                      "sha":  "102cb263dab7b1cdc4ae073816ba34aaf0845ccab7deb30acd29e481f4f9f45c",
-                      "zip":  10283218
+                      "size":  11663784,
+                      "sha":  "a877e679295f0e289f14acbf9af4a596982ff87f32c8a321792a8724a05b32f8",
+                      "zip":  10289646
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  441208048,
-                      "sha":  "1ee7f7a9574413624994fcb4dbbd476b4012d1864876fbb5ad23407866c07126",
-                      "zip":  429800099
+                      "size":  444923376,
+                      "sha":  "324936a61ce7ac5037fab612bab3319da8ceda23042a5a41f2c0c9534da14f21",
+                      "zip":  433338374
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  630375,
-                      "sha":  "5becf47a5179301179c99e872a4da6f89084da877bd0437611cc21e422785e3c",
-                      "zip":  361067
+                      "size":  646813,
+                      "sha":  "fad54bfa66678b8494f6fc6e1d7e65c7ab519518d496777c9ebaa8790bbfbd80",
+                      "zip":  369409
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -280,6 +280,16 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.9",
+                    "date":  "2026-12-26",
+                    "notes":  [
+                                  "Your characters float around the main menu, and any of them can play alone or with friends",
+                                  "Magic: learn spells and cast them with your left hand",
+                                  "Every main story is open from the start",
+                                  "A big, clear talking box that waits for you"
+                              ]
+                },
                 {
                     "version":  "0.8",
                     "date":  "2026-12-26",
