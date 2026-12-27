@@ -1,15 +1,15 @@
 {
-    "version":  "0.9",
+    "version":  "0.10",
     "date":  "2026-12-26",
     "notes":  [
-                  "Your characters float around the main menu, and any of them can play alone or with friends",
-                  "Magic: learn spells and cast them with your left hand",
-                  "Every main story is open from the start",
-                  "A big, clear talking box that waits for you"
+                  "Six classes: Knight, Barbarian, Rogue, Ranger, Wizard and Cleric",
+                  "Floors you clear stay cleared, and checkpoints are yours for good",
+                  "A wizard\u0027s tower with its own story, and magic shops to go with it",
+                  "Say a spell out loud to cast it"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  629474933,
-    "update":  443997429,
+    "full":  657499363,
+    "update":  472021759,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -235,21 +235,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11663784,
-                      "sha":  "a877e679295f0e289f14acbf9af4a596982ff87f32c8a321792a8724a05b32f8",
-                      "zip":  10289646
+                      "size":  11671980,
+                      "sha":  "b10a00219fe7ba77dbd7908779fa1d711a69b0f73ea136fa56646e95d1a11150",
+                      "zip":  10295514
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  444923376,
-                      "sha":  "324936a61ce7ac5037fab612bab3319da8ceda23042a5a41f2c0c9534da14f21",
-                      "zip":  433338374
+                      "size":  474005952,
+                      "sha":  "61ba32eba02d8c73df2a06750be4497e46eaac4db82e9f35ae9c9a976dde9c04",
+                      "zip":  461318145
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  646813,
-                      "sha":  "fad54bfa66678b8494f6fc6e1d7e65c7ab519518d496777c9ebaa8790bbfbd80",
-                      "zip":  369409
+                      "size":  702725,
+                      "sha":  "f9e686830c67186f6d078e8a46827e8fd36e628f28b282687f715ea5e53c7afe",
+                      "zip":  400192
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -274,12 +274,28 @@
                       "size":  1322,
                       "sha":  "c69fbd02e55fa3150daa80bcd57ed8194aa817815c2b973eabdb39395b619166",
                       "zip":  665
+                  },
+                  {
+                      "p":  "TalkEars.exe",
+                      "size":  15872,
+                      "sha":  "8c34629205a4eefd71e5475c3ced6a2865bf44aed256d29a24ea342e231b5208",
+                      "zip":  7908
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.10",
+                    "date":  "2026-12-26",
+                    "notes":  [
+                                  "Six classes: Knight, Barbarian, Rogue, Ranger, Wizard and Cleric",
+                                  "Floors you clear stay cleared, and checkpoints are yours for good",
+                                  "A wizard\u0027s tower with its own story, and magic shops to go with it",
+                                  "Say a spell out loud to cast it"
+                              ]
+                },
                 {
                     "version":  "0.9",
                     "date":  "2026-12-26",
