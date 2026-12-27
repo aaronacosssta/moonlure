@@ -1,5 +1,41 @@
 [
   {
+    "version": "0.10",
+    "date": "2026-12-26",
+    "name": "Choose your trouble",
+    "about": "Six classes, a wizard in a tower who will teach you magic, and caves that remember how far you got. The island got a big makeover too, with a proper castle hill, bigger homes and gardens.",
+    "top": [
+      "Six classes: Knight, Barbarian, Rogue, Ranger, Wizard and Cleric",
+      "Floors you clear stay cleared, and checkpoints are yours for good",
+      "A wizard's tower with its own story, and magic shops to go with it",
+      "Say a spell out loud to cast it"
+    ],
+    "added": [
+      "Pick one of six classes. Each has its own strengths and its own weapons, and the shops show what you can use.",
+      "Drop a weapon for a friend, or pick up what they left you.",
+      "Walk back through floors you've cleared. The gates are open and nothing is waiting for you.",
+      "A checkpoint every 5 floors that you keep, even if you die. In a group, you start from what everybody has reached.",
+      "Close the game after clearing a floor and you carry on from there.",
+      "Ozwin the wizard, his tower and a story of his own.",
+      "Two magic shops, with spells and charms for moondrops.",
+      "Say a spell's words into your microphone to cast it. The buttons still work.",
+      "Your bag opens as a magic circle over your palm.",
+      "Things happen in the caves now. Keep your eyes open.",
+      "New enemies, and bosses that know how to make an entrance.",
+      "Front yards, back yards, fences, low walls and patios. Villagers water their gardens.",
+      "Sit and lie down on the furniture at home.",
+      "The first time you play, the game finds your screen size and helps you fit everything on it. You can change it in the settings."
+    ],
+    "changed": [
+      "The castle stands on a real hill, with the cave in its side and a waterfall that comes from somewhere.",
+      "Homes are bigger inside.",
+      "The king has new quests.",
+      "Quieter fires.",
+      "More in the air: leaves on the roads, dust in the caves, spray at the falls, moths at the lamps and a sparkle when you find something."
+    ],
+    "removed": []
+  },
+  {
     "version": "0.9",
     "date": "2026-12-26",
     "name": "Pick a head, any head",
