@@ -1,15 +1,12 @@
 {
-    "version":  "0.10",
-    "date":  "2026-12-26",
+    "version":  "0.10.1",
+    "date":  "2026-12-27",
     "notes":  [
-                  "Six classes: Knight, Barbarian, Rogue, Ranger, Wizard and Cleric",
-                  "Floors you clear stay cleared, and checkpoints are yours for good",
-                  "A wizard\u0027s tower with its own story, and magic shops to go with it",
-                  "Say a spell out loud to cast it"
+                  "You can pick your class with a controller now"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  657499363,
-    "update":  472021759,
+    "full":  657499520,
+    "update":  461726402,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -242,14 +239,14 @@
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
                       "size":  474005952,
-                      "sha":  "61ba32eba02d8c73df2a06750be4497e46eaac4db82e9f35ae9c9a976dde9c04",
-                      "zip":  461318145
+                      "sha":  "8ab2578237757f956022e95b0d0e81ad73e922f764157fd7b807bac8ec1de015",
+                      "zip":  461318306
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
                       "size":  702725,
-                      "sha":  "f9e686830c67186f6d078e8a46827e8fd36e628f28b282687f715ea5e53c7afe",
-                      "zip":  400192
+                      "sha":  "06f2a3b65ca676c500f052e13139eb564ea5601aa5ce70b049747ea56db2f762",
+                      "zip":  400189
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -278,14 +275,21 @@
                   {
                       "p":  "TalkEars.exe",
                       "size":  15872,
-                      "sha":  "8c34629205a4eefd71e5475c3ced6a2865bf44aed256d29a24ea342e231b5208",
-                      "zip":  7908
+                      "sha":  "0bda9a262332b5b5ff06acd2e365432ba536d7cc8e966f13b9579684733805bc",
+                      "zip":  7907
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.10.1",
+                    "date":  "2026-12-27",
+                    "notes":  [
+                                  "You can pick your class with a controller now"
+                              ]
+                },
                 {
                     "version":  "0.10",
                     "date":  "2026-12-26",
