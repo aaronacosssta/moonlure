@@ -1,5 +1,49 @@
 [
   {
+    "version": "0.9",
+    "date": "2026-12-26",
+    "name": "Pick a head, any head",
+    "about": "Your characters float around the main menu now, waiting for you to pick one. Take the same one on your own or with friends and carry on either way. The first magic is in as well, and talking to people is a lot easier on the eyes.",
+    "top": [
+      "Your characters float around the main menu, and any of them can play alone or with friends",
+      "Magic: learn spells and cast them with your left hand",
+      "Every main story is open from the start",
+      "A big, clear talking box that waits for you"
+    ],
+    "added": [
+      "Pick your character from the main menu. Each one keeps its own progress, alone or with friends.",
+      "New games start on the moon, where you make your character and give it a name. Turn it around to have a proper look.",
+      "Spells for your left hand, with their own page in your bag.",
+      "The game saves by itself now and then when you walk into a new area.",
+      "A few graphics extras in the settings: film grain and a fish eye lens."
+    ],
+    "changed": [
+      "The king's story is still the main one, but Captain Dante's is open from the start too.",
+      "The king has a lot more to say, and he'd like you to come back and tell him how it went.",
+      "Quest talk sits in one big box. Press the button for the next line whenever you've read it.",
+      "The answer that moves a story along is always at the top, in yellow.",
+      "Villagers stop and look at you while you talk. They only know your name once you've met.",
+      "The maps show the places you need and nothing else. Your home and your friends' homes have bright badges, and the markers are bigger.",
+      "Only a controller that hasn't joined yet can hold its button to join on the same screen.",
+      "The view button goes in order: your own eyes, close, middle, far.",
+      "Simpler bars, a mini map without a border, sharper markers and a cleaner compass.",
+      "Stamina comes back a bit faster.",
+      "If a run goes wrong, you keep every moondrop you'd picked up.",
+      "Stand still with empty hands and you can look around yourself without turning. Your head follows, and looks at you from the front.",
+      "You can get into the tavern again.",
+      "The moon is much bigger, with craters.",
+      "Switching between full screen and a window no longer crashes the game",
+      "Quests now show one step at a time, with finished steps greyed out above",
+      "The cigarette pack sits properly in the hand on all four races. Put it away and it sticks out of your pocket, if your outfit has one.",
+      "Sit on the seesaw alone and a villager nearby comes over to join you.",
+      "The tug of war and the skipping rope are gone.",
+      "Dark cave corners aren't pitch black any more."
+    ],
+    "removed": [
+      "The count of enemies left. You see the wave number when a wave starts, and that's it."
+    ]
+  },
+  {
     "version": "0.8",
     "date": "2026-12-26",
     "name": "The big one that got away",
