@@ -1,12 +1,14 @@
 {
-    "version":  "0.11.1",
+    "version":  "0.12",
     "date":  "2026-12-28",
     "notes":  [
-                  "Bosses face the camera when they arrive"
+                  "New weapon swings with trails that follow the blade",
+                  "Bigger caves",
+                  "Every shop has its own front"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  680512430,
-    "update":  476136032,
+    "full":  693748299,
+    "update":  499695628,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -245,20 +247,20 @@
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
                       "size":  11698612,
-                      "sha":  "c300e72f784e3948b893f160316d83836811f5b152e29bc9097ac9760800e4f7",
-                      "zip":  10323727
+                      "sha":  "a9f0a512a14d094b31c89701db6a94f6d7274f6762d46f796f8c59cce9198150",
+                      "zip":  10323974
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  489702272,
-                      "sha":  "cc38d20b0dedc08a115a5304c8c37e3ee5919558a912064e983a6b838af3afe9",
-                      "zip":  475665841
+                      "size":  503378864,
+                      "sha":  "b7c5a0d2424768ca8173d75cff063a4580d1481037f666e5f5d2fa5f21fb8c47",
+                      "zip":  488897087
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  816731,
-                      "sha":  "dea739542809c81ffadbf84eb3e262cd425a0850e94b2adff73298bbd323b48f",
-                      "zip":  462282
+                      "size":  825892,
+                      "sha":  "16aa5f50eafc10232ea2928c606e4f1150768bb95724ddc2f72382159c282bb4",
+                      "zip":  466657
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -287,14 +289,23 @@
                   {
                       "p":  "TalkEars.exe",
                       "size":  15872,
-                      "sha":  "efddfbb8319ba39b11808a4dace21ed03f2e2fb03e7717fd45db295b827e6a43",
-                      "zip":  7909
+                      "sha":  "ee6530a94db44cd08c89ec9cad8b165e625c5c899d895fbc176b099a5d2f092f",
+                      "zip":  7910
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.12",
+                    "date":  "2026-12-28",
+                    "notes":  [
+                                  "New weapon swings with trails that follow the blade",
+                                  "Bigger caves",
+                                  "Every shop has its own front"
+                              ]
+                },
                 {
                     "version":  "0.11.1",
                     "date":  "2026-12-28",
