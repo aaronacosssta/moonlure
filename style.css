@@ -96,3 +96,4 @@ nav{view-transition-name:nav}
 @keyframes slide{from{opacity:0;transform:translateX(var(--from,36px))}}
 @supports(animation-timeline:scroll()){.hero img{animation:drift linear both;animation-timeline:scroll();animation-range:0 100svh}@keyframes drift{to{transform:translateY(9%)}}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+.film{grid-column:1/-1}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px;background:#120b26}
