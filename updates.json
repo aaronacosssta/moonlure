@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.11.1",
+    "date": "2026-12-28",
+    "name": "Eye to eye",
+    "about": "A small fix for the boss entrances.",
+    "top": [
+      "Bosses face the camera when they arrive"
+    ],
+    "fixed": [
+      "On the host's screen, bosses could look away from the camera during their entrance. They face it now."
+    ]
+  },
+  {
     "version": "0.11",
     "date": "2026-12-28",
     "name": "Bring a friend",
