@@ -1,15 +1,12 @@
 {
-    "version":  "0.11",
+    "version":  "0.11.1",
     "date":  "2026-12-28",
     "notes":  [
-                  "Host a game, share a 4-digit code and play together",
-                  "Caves in five areas: three waves, a boss, a campsite",
-                  "New looks and new moves for every enemy and boss",
-                  "60 new weapons, 31 new spells and 24 new outfits"
+                  "Bosses face the camera when they arrive"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  680512403,
-    "update":  495192965,
+    "full":  680512430,
+    "update":  476136032,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -254,14 +251,14 @@
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
                       "size":  489702272,
-                      "sha":  "3b5d060048fcbfe87cdcdc2e4ac94f681adbf8e2c59e35f2972496214337ea24",
-                      "zip":  475665818
+                      "sha":  "cc38d20b0dedc08a115a5304c8c37e3ee5919558a912064e983a6b838af3afe9",
+                      "zip":  475665841
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
                       "size":  816731,
-                      "sha":  "e6a876c381c7a2fd36b82fcb37a5b3f2eaed4c15d27c5a3e4a29b6bf7415aae9",
-                      "zip":  462281
+                      "sha":  "dea739542809c81ffadbf84eb3e262cd425a0850e94b2adff73298bbd323b48f",
+                      "zip":  462282
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -290,14 +287,21 @@
                   {
                       "p":  "TalkEars.exe",
                       "size":  15872,
-                      "sha":  "de4fe6406fb0917bffe114b0a3c5a3b4432a72abe39adf0ac525616a7507d812",
-                      "zip":  7906
+                      "sha":  "efddfbb8319ba39b11808a4dace21ed03f2e2fb03e7717fd45db295b827e6a43",
+                      "zip":  7909
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.11.1",
+                    "date":  "2026-12-28",
+                    "notes":  [
+                                  "Bosses face the camera when they arrive"
+                              ]
+                },
                 {
                     "version":  "0.11",
                     "date":  "2026-12-28",
