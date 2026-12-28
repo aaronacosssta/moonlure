@@ -1,6 +1,95 @@
 [
-{"version": "0.10.1.1", "date": "2026-12-27", "name": "Mind your head", "about": "A small fix for the wizard's tower.", "top": ["You can climb the wizard's tower now"], "added": [], "changed": ["Nothing blocks the stairs in the wizard's tower any more."], "removed": []},
-{"version": "0.10.1", "date": "2026-12-27", "name": "Pick a class, any class", "about": "A small fix for controllers.", "top": ["You can pick your class with a controller now"], "added": [], "changed": ["Left and right on the class page choose your class."], "removed": []},
+  {
+    "version": "0.11",
+    "date": "2026-12-28",
+    "name": "Bring a friend",
+    "about": "Play with friends over the internet with a 4-digit code, and nothing extra to install. The caves, the enemies, the bosses, the magic and the sounds got a big makeover too.",
+    "top": [
+      "Host a game, share a 4-digit code and play together",
+      "Caves in five areas: three waves, a boss, a campsite",
+      "New looks and new moves for every enemy and boss",
+      "60 new weapons, 31 new spells and 24 new outfits"
+    ],
+    "added": [
+      "Host or join with a 4-digit code. No Radmin and no account needed.",
+      "Friends: add each other with a friend code, see who is online and join their open games.",
+      "Make your game open or private, even while you play.",
+      "Enemies drop tiny mana balls that fly to you.",
+      "Hold left, up or right on the D-pad and pick a potion or a spell with the right stick. On a keyboard, hold F, 5 or 6 and flick the mouse.",
+      "Magic for each hand: up on the D-pad is your left hand, right is your right hand.",
+      "Drop a shield for a friend.",
+      "Bigger text and menus for small screens, in the settings under Game.",
+      "60 new weapons, with something for every class.",
+      "31 new spells, and a whole school of shadow magic.",
+      "24 new outfits.",
+      "A farmers market in the middle of town. The villagers take turns selling things that suit them.",
+      "Every class stands and carries itself in its own way.",
+      "Enemies you set on fire burn, and you can see it.",
+      "Every weapon and every kind of magic sounds different when it hits.",
+      "You can see your own hands in first person."
+    ],
+    "changed": [
+      "Every cave has five areas now: three with a wave each, then a boss, then a campsite. The gate opens when you win.",
+      "No boss shows up twice, and each one looks at you at the end of its entrance.",
+      "Skeletons fall into a pile of bones, and everything else has its own way to go.",
+      "Slimes leave a wet smear behind them.",
+      "New sounds for every enemy, how it moves and how it falls. Weapon swings match what you see.",
+      "Healing potions work much faster, and you can drink another one while the first still works.",
+      "On a controller you reel fish in by spinning the right stick counter-clockwise.",
+      "New fishing animations, from the cast to the catch.",
+      "Sharper icons.",
+      "Mirk closed the curio shop and enjoys long walks now. Tansy sells the dyes.",
+      "Every enemy and boss has a sharper, more detailed body. Skeletons have dark, empty eye sockets.",
+      "Bosses wind up slowly and strike fast, and now and then they hold a blow back to catch you out.",
+      "The bosses have new names. Say hello to Gravemaw, the Walking Keep.",
+      "Lightning looks like lightning, fire looks like fire, and neither goes on forever.",
+      "Poison lasts longer.",
+      "Everybody holds their weapons properly, enemies too.",
+      "The toy shop is a corner store now.",
+      "Grass, trees and clothes move in the wind.",
+      "The class page fits on the screen in split screen.",
+      "Sitting down in the tavern no longer blocks your view.",
+      "Magic lights up whatever is around it, and so do burning enemies.",
+      "Every fire is made of see-through, moving flames now, from the campfires down to the candles, and lights up what is around it.",
+      "Magic gathers in your hand with spiralling lights and a circle of runes that draws itself while you charge.",
+      "Two spells run together into one knot between your hands, and two streams wind round each other.",
+      "A stream cannot be charged any more: hold a charged spell in the other hand and it feeds the stream.",
+      "Running, dodging and fighting cost no stamina in the hub."
+    ],
+    "removed": [
+      "The curio shop",
+      "The three D-pad spell slots",
+      "The toy shop"
+    ]
+  },
+  {
+    "version": "0.10.1.1",
+    "date": "2026-12-27",
+    "name": "Mind your head",
+    "about": "A small fix for the wizard's tower.",
+    "top": [
+      "You can climb the wizard's tower now"
+    ],
+    "added": [],
+    "changed": [
+      "Nothing blocks the stairs in the wizard's tower any more."
+    ],
+    "removed": []
+  },
+  {
+    "version": "0.10.1",
+    "date": "2026-12-27",
+    "name": "Pick a class, any class",
+    "about": "A small fix for controllers.",
+    "top": [
+      "You can pick your class with a controller now"
+    ],
+    "added": [],
+    "changed": [
+      "Left and right on the class page choose your class."
+    ],
+    "removed": []
+  },
   {
     "version": "0.10",
     "date": "2026-12-26",
