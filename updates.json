@@ -1,472 +1,503 @@
 [
-  {
-    "version": "0.11.1",
-    "date": "2026-12-28",
-    "name": "Eye to eye",
-    "about": "A small fix for the boss entrances.",
-    "top": [
-      "Bosses face the camera when they arrive"
-    ],
-    "fixed": [
-      "On the host's screen, bosses could look away from the camera during their entrance. They face it now."
-    ]
-  },
-  {
-    "version": "0.11",
-    "date": "2026-12-28",
-    "name": "Bring a friend",
-    "about": "Play with friends over the internet with a 4-digit code, and nothing extra to install. The caves, the enemies, the bosses, the magic and the sounds got a big makeover too.",
-    "top": [
-      "Host a game, share a 4-digit code and play together",
-      "Caves in five areas: three waves, a boss, a campsite",
-      "New looks and new moves for every enemy and boss",
-      "60 new weapons, 31 new spells and 24 new outfits"
-    ],
-    "added": [
-      "Host or join with a 4-digit code. No Radmin and no account needed.",
-      "Friends: add each other with a friend code, see who is online and join their open games.",
-      "Make your game open or private, even while you play.",
-      "Enemies drop tiny mana balls that fly to you.",
-      "Hold left, up or right on the D-pad and pick a potion or a spell with the right stick. On a keyboard, hold F, 5 or 6 and flick the mouse.",
-      "Magic for each hand: up on the D-pad is your left hand, right is your right hand.",
-      "Drop a shield for a friend.",
-      "Bigger text and menus for small screens, in the settings under Game.",
-      "60 new weapons, with something for every class.",
-      "31 new spells, and a whole school of shadow magic.",
-      "24 new outfits.",
-      "A farmers market in the middle of town. The villagers take turns selling things that suit them.",
-      "Every class stands and carries itself in its own way.",
-      "Enemies you set on fire burn, and you can see it.",
-      "Every weapon and every kind of magic sounds different when it hits.",
-      "You can see your own hands in first person."
-    ],
-    "changed": [
-      "Every cave has five areas now: three with a wave each, then a boss, then a campsite. The gate opens when you win.",
-      "No boss shows up twice, and each one looks at you at the end of its entrance.",
-      "Skeletons fall into a pile of bones, and everything else has its own way to go.",
-      "Slimes leave a wet smear behind them.",
-      "New sounds for every enemy, how it moves and how it falls. Weapon swings match what you see.",
-      "Healing potions work much faster, and you can drink another one while the first still works.",
-      "On a controller you reel fish in by spinning the right stick counter-clockwise.",
-      "New fishing animations, from the cast to the catch.",
-      "Sharper icons.",
-      "Mirk closed the curio shop and enjoys long walks now. Tansy sells the dyes.",
-      "Every enemy and boss has a sharper, more detailed body. Skeletons have dark, empty eye sockets.",
-      "Bosses wind up slowly and strike fast, and now and then they hold a blow back to catch you out.",
-      "The bosses have new names. Say hello to Gravemaw, the Walking Keep.",
-      "Lightning looks like lightning, fire looks like fire, and neither goes on forever.",
-      "Poison lasts longer.",
-      "Everybody holds their weapons properly, enemies too.",
-      "The toy shop is a corner store now.",
-      "Grass, trees and clothes move in the wind.",
-      "The class page fits on the screen in split screen.",
-      "Sitting down in the tavern no longer blocks your view.",
-      "Magic lights up whatever is around it, and so do burning enemies.",
-      "Every fire is made of see-through, moving flames now, from the campfires down to the candles, and lights up what is around it.",
-      "Magic gathers in your hand with spiralling lights and a circle of runes that draws itself while you charge.",
-      "Two spells run together into one knot between your hands, and two streams wind round each other.",
-      "A stream cannot be charged any more: hold a charged spell in the other hand and it feeds the stream.",
-      "Running, dodging and fighting cost no stamina in the hub."
-    ],
-    "removed": [
-      "The curio shop",
-      "The three D-pad spell slots",
-      "The toy shop"
-    ]
-  },
-  {
-    "version": "0.10.1.1",
-    "date": "2026-12-27",
-    "name": "Mind your head",
-    "about": "A small fix for the wizard's tower.",
-    "top": [
-      "You can climb the wizard's tower now"
-    ],
-    "added": [],
-    "changed": [
-      "Nothing blocks the stairs in the wizard's tower any more."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.10.1",
-    "date": "2026-12-27",
-    "name": "Pick a class, any class",
-    "about": "A small fix for controllers.",
-    "top": [
-      "You can pick your class with a controller now"
-    ],
-    "added": [],
-    "changed": [
-      "Left and right on the class page choose your class."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.10",
-    "date": "2026-12-26",
-    "name": "Choose your trouble",
-    "about": "Six classes, a wizard in a tower who will teach you magic, and caves that remember how far you got. The island got a big makeover too, with a proper castle hill, bigger homes and gardens.",
-    "top": [
-      "Six classes: Knight, Barbarian, Rogue, Ranger, Wizard and Cleric",
-      "Floors you clear stay cleared, and checkpoints are yours for good",
-      "A wizard's tower with its own story, and magic shops to go with it",
-      "Say a spell out loud to cast it"
-    ],
-    "added": [
-      "Pick one of six classes. Each has its own strengths and its own weapons, and the shops show what you can use.",
-      "Drop a weapon for a friend, or pick up what they left you.",
-      "Walk back through floors you've cleared. The gates are open and nothing is waiting for you.",
-      "A checkpoint every 5 floors that you keep, even if you die. In a group, you start from what everybody has reached.",
-      "Close the game after clearing a floor and you carry on from there.",
-      "Ozwin the wizard, his tower and a story of his own.",
-      "Two magic shops, with spells and charms for moondrops.",
-      "Say a spell's words into your microphone to cast it. The buttons still work.",
-      "Your bag opens as a magic circle over your palm.",
-      "Things happen in the caves now. Keep your eyes open.",
-      "New enemies, and bosses that know how to make an entrance.",
-      "Front yards, back yards, fences, low walls and patios. Villagers water their gardens.",
-      "Sit and lie down on the furniture at home.",
-      "The first time you play, the game finds your screen size and helps you fit everything on it. You can change it in the settings."
-    ],
-    "changed": [
-      "The castle stands on a real hill, with the cave in its side and a waterfall that comes from somewhere.",
-      "Homes are bigger inside.",
-      "The king has new quests.",
-      "Quieter fires.",
-      "More in the air: leaves on the roads, dust in the caves, spray at the falls, moths at the lamps and a sparkle when you find something."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.9",
-    "date": "2026-12-26",
-    "name": "Pick a head, any head",
-    "about": "Your characters float around the main menu now, waiting for you to pick one. Take the same one on your own or with friends and carry on either way. The first magic is in as well, and talking to people is a lot easier on the eyes.",
-    "top": [
-      "Your characters float around the main menu, and any of them can play alone or with friends",
-      "Magic: learn spells and cast them with your left hand",
-      "Every main story is open from the start",
-      "A big, clear talking box that waits for you"
-    ],
-    "added": [
-      "Pick your character from the main menu. Each one keeps its own progress, alone or with friends.",
-      "New games start on the moon, where you make your character and give it a name. Turn it around to have a proper look.",
-      "Spells for your left hand, with their own page in your bag.",
-      "The game saves by itself now and then when you walk into a new area.",
-      "A few graphics extras in the settings: film grain and a fish eye lens."
-    ],
-    "changed": [
-      "The king's story is still the main one, but Captain Dante's is open from the start too.",
-      "The king has a lot more to say, and he'd like you to come back and tell him how it went.",
-      "Quest talk sits in one big box. Press the button for the next line whenever you've read it.",
-      "The answer that moves a story along is always at the top, in yellow.",
-      "Villagers stop and look at you while you talk. They only know your name once you've met.",
-      "The maps show the places you need and nothing else. Your home and your friends' homes have bright badges, and the markers are bigger.",
-      "Only a controller that hasn't joined yet can hold its button to join on the same screen.",
-      "The view button goes in order: your own eyes, close, middle, far.",
-      "Simpler bars, a mini map without a border, sharper markers and a cleaner compass.",
-      "Stamina comes back a bit faster.",
-      "If a run goes wrong, you keep every moondrop you'd picked up.",
-      "Stand still with empty hands and you can look around yourself without turning. Your head follows, and looks at you from the front.",
-      "You can get into the tavern again.",
-      "The moon is much bigger, with craters.",
-      "Switching between full screen and a window no longer crashes the game",
-      "Quests now show one step at a time, with finished steps greyed out above",
-      "The cigarette pack sits properly in the hand on all four races. Put it away and it sticks out of your pocket, if your outfit has one.",
-      "Sit on the seesaw alone and a villager nearby comes over to join you.",
-      "The tug of war and the skipping rope are gone.",
-      "Dark cave corners aren't pitch black any more."
-    ],
-    "removed": [
-      "The count of enemies left. You see the wave number when a wave starts, and that's it."
-    ]
-  },
-  {
-    "version": "0.8",
-    "date": "2026-12-26",
-    "name": "The big one that got away",
-    "about": "Fishing got a complete do-over. The fish fights back now, you can see it doing it, and when you win you get to hold the thing up like you've just won a trophy.",
-    "top": [
-      "Fishing is a proper fight, and you can watch the fish try to escape",
-      "Fish go in your bag, so you can show them off, store them or put them in a tank",
-      "Aquariums with swaying plants, bubbles and moving light",
-      "Enemies and bosses wind up and swing like they mean it"
-    ],
-    "added": [
-      "Hooked fish run left, run right and jump clear out of the water. Lean against them to wear them out, and let go of the reel when they jump.",
-      "A Fish page in your bag. Pick one and hold it up for everybody to see.",
-      "Room for fish in your chest at home, next to the tank.",
-      "Plants, bubbles and rippling light in the aquarium and in your fish tank at home. The fish wag their tails now, too."
-    ],
-    "changed": [
-      "The fishing screen is new. One big word tells you what to do.",
-      "The aquarium takes a fish out of your bag now. If you were already playing, you get one of every kind you've caught that isn't in a tank yet.",
-      "Enemies have attack animations, and every boss moves to match the attack it's doing.",
-      "The red ring on the ground is a spinning ritual circle with sparks, and its lines open and close.",
-      "The walkway around the top of the lighthouse is wider, so there's room for all of you.",
-      "You can sit down at the end of the fishing deck again, and the middle of town no longer asks if you'd like to cast a line."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.7",
-    "date": "2026-12-26",
-    "name": "Somebody's up in the lighthouse",
-    "about": "New games open with a proper intro now, and the first climb up the lighthouse is something you should do with friends. Also the king is back on his throne. 0.6 dropped him under the castle floor. We're so sorry, your majesty.",
-    "top": [
-      "An opening for new games, and you land on a moonbeam",
-      "Two scenes in the lighthouse, starring you and your friends",
-      "Rain, and windows you can actually look out of",
-      "Slimes splat, ghosts poof, and every attack got new effects"
-    ],
-    "added": [
-      "A short opening when you start a new game. Loading an old one drops you in on a beam of moonlight.",
-      "The first time you climb the lighthouse, you and whoever's with you get a little scene on the stairs, and then another one at the top. Everybody sees their own wizard go first.",
-      "It rains after that, until somebody goes on a run.",
-      "You can see the whole island from the lighthouse windows.",
-      "A save button, and a button back to the main menu. Both are in the settings.",
-      "Ghosts vanish in a little puff instead of falling over. Slimes go splat."
-    ],
-    "changed": [
-      "The king stays on his throne, always. If you couldn't start the story in 0.6, you can now.",
-      "Sword swings, spells, hits and shockwaves are solid 3D shapes that crumble away.",
-      "Slimes glide along like slimes. No more arms, no more flying leaps.",
-      "The danger warning is a glowing ring of light around your head.",
-      "The D-pad menu is cleaner. Down on the D-pad steps through the camera distances and first person, and the button on the left only opens your inventory now.",
-      "Menus bounce a bit more."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.6.1",
-    "date": "2026-12-25",
-    "name": "Who left the fog machine on",
-    "about": "0.6 buried the whole town in fog, so you couldn't see any of the new stuff. Sorry! It's gone now.",
-    "top": [
-      "The town isn't buried in fog anymore",
-      "Everything else is the same as 0.6"
-    ],
-    "added": [],
-    "changed": [
-      "The fog in town is back to how it was before 0.6."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.6",
-    "date": "2026-12-25",
-    "name": "The old man in the lighthouse",
-    "about": "There's a lighthouse on the island now, and somebody lives in it. Go say hello to Captain Dante. Bring a friend, and maybe some tissues. The town got bigger too, and there's finally a place to get a drink.",
-    "top": [
-      "Captain Dante's story, in five chapters",
-      "An aquarium that fills up with the fish you catch",
-      "The Tipsy Newt, a tavern with food, ale and bad decisions",
-      "Decorate your own home, piece by piece"
-    ],
-    "added": [
-      "Captain Dante, who has been alone in his lighthouse for a very long time. Climb up, listen, and find out what he was locked up for.",
-      "An aquarium. Show it what you caught and it swims around in the big tanks for everybody.",
-      "A diving bell that goes down to somewhere very blue.",
-      "Four more fishing rods. Some you buy with moondrops, some you're given.",
-      "The Tipsy Newt. Grab a seat, order something, and the waiter brings it over. The ale does what ale does.",
-      "A home editor. Buy furniture, put it where you like, turn it, move it, or take it all back.",
-      "Villagers have homes and things to do all day now.",
-      "Puzzles, keys and locked vaults in the caves.",
-      "Riddles. They're hard. You've been warned.",
-      "You can share a cigarette with a friend."
-    ],
-    "changed": [
-      "You can fish anywhere near water, not just off the dock.",
-      "The town is bigger, and the map has a lot more on it. Your friends show up on it too.",
-      "Voices echo in the caves and sound close and quiet indoors."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.5.1",
-    "date": "2026-12-25",
-    "name": "The new monsters, for real this time",
-    "about": "We said 0.5 had new enemies. It didn't. The old ones got packed by mistake. Sorry about that! Here are the real ones.",
-    "top": [
-      "Every enemy and boss has a new body",
-      "They walk, crawl and hop differently now",
-      "Slimes drag themselves around by the arm"
-    ],
-    "added": [
-      "Slimes throw out an arm, grab the floor and haul themselves along. It's slow. It's also kind of gross.",
-      "New bodies for every enemy and all five bosses."
-    ],
-    "changed": [
-      "Slimes stopped sinking into the floor.",
-      "Enemies keep their feet on the ground on slopes and bumps."
-    ],
-    "removed": []
-  },
-  {
-    "version": "0.5",
-    "date": "2026-12-25",
-    "name": "Dealt a good hand",
-    "about": "The perk totems are back to being stone tablets, and now they get dealt to you like cards. There's new music and a dreamier main menu too.",
-    "top": [
-      "Perk tablets are real stone now, and they get dealt like cards",
-      "New sounds and music all over the place",
-      "Chunkier, lower-poly wizards",
-      "A ring of runes that shows where the next hit is coming from"
-    ],
-    "added": [
-      "New music for the areas and shops that didn't have their own.",
-      "A ring of runes around your head that shows where the next hit is coming from.",
-      "A dreamier main menu, with things floating by while you pick.",
-      "Settings are sorted into categories, and your character hangs out next to them."
-    ],
-    "changed": [
-      "The perk tablets are cracked, glowing stone. The one you're on lifts up a little.",
-      "Enemies now keep up with your permanent upgrades. Once a run starts, they grow along with your temporary ones too.",
-      "Players and Wickle have simpler, chunkier shapes. Same faces, though.",
-      "Talking to the king for the first time goes straight into his scene. With friends, it waits for everyone.",
-      "Holding a button to answer someone fills the same ring you see on doors.",
-      "The A and B buttons swapped places when you're talking to someone."
-    ],
-    "removed": [
-      "The old danger mark over your head. The rune ring does its job now."
-    ]
-  },
-  {
-    "version": "0.4",
-    "date": "2026-12-25",
-    "name": "Wickle sets up shop",
-    "about": "Moonlure finally has a main menu! There's also a strange little shopkeeper living in the caves now. He's friendly. Probably. This one is fresh out of the oven, so if something breaks, tell us.",
-    "top": [
-      "There's a main menu now, with three save files",
-      "Wickle runs the perk stall down in the caves",
-      "You can double jump, if you get lucky",
-      "Every perk is carved into a glowing totem"
-    ],
-    "added": [
-      "A real main menu. No more getting dropped straight into town.",
-      "Three save files. Copy one before you do something silly, or delete it and start over.",
-      "Wickle, who runs the stall between caves and hums his own little tune.",
-      "Double jump. It's a legendary perk, so don't expect it every run.",
-      "Second breath, a perk that gets your stamina coming back sooner.",
-      "Long legs, a perk that makes your stamina last longer."
-    ],
-    "changed": [
-      "You get one perk per stall now, so choose carefully. The good news is that they stack.",
-      "Pick perks with the left stick, the mouse or the arrow keys.",
-      "The dark tunnels between caves were way too long and everybody got lost. They're much shorter now, with glowing mushrooms to follow.",
-      "Potions got new pictures that look like something a wizard would own.",
-      "Your shard count is smaller and easier to read.",
-      "Escape opens settings, like you'd expect.",
-      "Trees stopped growing through people's houses.",
-      "You hold the button to pick what to say, so no more agreeing to things by accident.",
-      "On a controller, the choices line up with your buttons: Y, X, B, A from the top. B says goodbye.",
-      "On a keyboard, pick what to say with the mouse wheel, a click or 1 to 4.",
-      "B (or Circle) backs you out of menus. Selling moved to A.",
-      "Nobody smokes with two hands anymore.",
-      "In the caves, the left trigger is your second attack when you're holding a wand or two weapons.",
-      "Wands and staffs take both hands now, so no carrying a second item with them."
-    ],
-    "removed": [
-      "The potion list on the left of the screen. It was just in the way.",
-      "Picking perks with the D-pad."
-    ]
-  },
-  {
-    "version": "0.3",
-    "date": "2026-12-25",
-    "name": "Combos that hurt",
-    "about": "A small one, mostly about making fights feel better. Finish a combo and you'll see what we mean.",
-    "top": [
-      "Finish a combo and even bosses stumble",
-      "Daggers finally look like daggers",
-      "Your hotbar shows your actual weapons",
-      "Everyone has their old face back"
-    ],
-    "added": [
-      "Land a full sword or dagger combo and whatever you're hitting stumbles for about a second. Yes, bosses too.",
-      "A sneaky, crouched thief stance when your daggers are out.",
-      "Pictures of your own weapons in the hotbar and D-pad slots.",
-      "A bunny wizard icon."
-    ],
-    "changed": [
-      "Daggers are held backwards, and you cross your arms to block.",
-      "Players have their old faces back. The scary ones belong to the enemies.",
-      "The camera swings out wider when you talk to someone up close, so nobody's head is in the way.",
-      "Button hints moved above the D-pad. They used to hide behind it."
-    ]
-  },
-  {
-    "version": "0.2",
-    "date": "2026-12-25",
-    "name": "Home sweet home",
-    "about": "The big one. You get a house, enemies got meaner, and the town filled up.",
-    "top": [
-      "Everybody gets a house, and you can decorate it",
-      "Shields, blocking and parrying",
-      "Every enemy and boss was redone, with its own attacks",
-      "A mark pops up over your head right before you get hit",
-      "A bigger castle, a fishing dock and more homes in town",
-      "Your health, mana and stamina bars grow as you upgrade"
-    ],
-    "added": [
-      "A house for every player. It comes with a few things, and you can swap out all of them.",
-      "A furniture shop, because of course.",
-      "A wardrobe in every house, where you change outfits.",
-      "Shields! You can also block and parry with a sword.",
-      "A mark over your head right before an attack lands. When you see it, move.",
-      "Four quick items on the D-pad, shown in the bottom right.",
-      "A toy shop with a camera, a microphone and other nonsense.",
-      "Eyewear.",
-      "A fishing dock.",
-      "You can go inside villagers' houses now, and see their shadows in the lit windows.",
-      "Campfires. Rest at one and you'll heal.",
-      "Enemies sometimes drop health potions.",
-      "Poison spores, ground slams and other nasty tricks, depending on who you're fighting.",
-      "Each cave area has its own music, and it builds when a fight starts."
-    ],
-    "changed": [
-      "Every enemy and boss looks new and moves a lot smoother.",
-      "Upgrades you buy in the caves last for that run. The ones from town are yours for good.",
-      "If the whole group goes down, you drop back one area. You don't lose everything anymore.",
-      "The upgrade cauldron got a new menu you can scroll through.",
-      "Your health, mana and stamina bars start short and grow with your upgrades.",
-      "Villagers have more to say, and they don't all say the same thing.",
-      "The castle is bigger, and the cave entrance looks like it belongs in the hill.",
-      "First person is down on the D-pad now.",
-      "In fights on a controller, LT blocks. Hold X to talk instead.",
-      "When you play alone, the game waits for you while a menu is open."
-    ],
-    "removed": [
-      "Changing outfits from the menu. Use your wardrobe.",
-      "The crystal explosion when enemies died or a boss showed up."
-    ]
-  },
-  {
-    "version": "0.1",
-    "date": "2026-12-24",
-    "name": "Hello, world",
-    "about": "The first version friends could download. It was rough, but it was ours.",
-    "top": [
-      "A moonlit town with quests and a frog for a king",
-      "Shops for clothes, hats, weapons and potions",
-      "Runs into the crystal cave, with waves of enemies and bosses",
-      "Online play, voice chat and split screen for four",
-      "Dodging, parrying and swords that glow",
-      "See-through slimes and very unhappy ghosts"
-    ],
-    "added": [
-      "A moonlit town full of villagers, quests and a frog who is somehow the king.",
-      "Shops for clothes, hats, weapons and potions. You pay with moondrops you earn by playing.",
-      "Runs down into the crystal cave, with waves of enemies and a boss at the end.",
-      "Online play with friends.",
-      "Split screen for up to four people on one couch.",
-      "Voice chat.",
-      "Dodging, parrying and sword charges that glow.",
-      "Villagers you can talk to, with choices for what to say back.",
-      "See-through slimes, and ghosts with faces you won't like.",
-      "A mini map.",
-      "A controls page that shows whatever you're playing with, controller or keyboard."
-    ]
-  }
+ {
+  "version": "0.12",
+  "date": "2026-12-28",
+  "name": "Swing for the moon",
+  "about": "Weapons finally swing like they weigh something, the caves got bigger, and every shop has a front you can spot from across the square.",
+  "top": [
+   "New weapon swings with trails that follow the blade",
+   "Bigger caves",
+   "Every shop has its own front"
+  ],
+  "added": [
+   "Weapon swings are new: a wind-up, a fast strike and a heavy follow-through, with the chest, feet and free hand moving too",
+   "Forehand, backhand, overhead chop and a wide heavy sweep, each flowing into the next",
+   "A new blade trail that follows the exact path of the weapon, coloured by what you are holding",
+   "Every shop has its own front: a giant sword through the roof, a brewing bottle, a wizard hat, scissors and spools of thread, an open book, a ringed gem, and a very pleased rice ball",
+   "You always see your hands in first person",
+   "Mirk talks with his hands"
+  ],
+  "changed": [
+   "Cave areas are bigger",
+   "First-person hands sit lower and further to the sides, out of your view",
+   "Rubble from big attacks clears much sooner",
+   "The hub paths are clear: market stands moved off the road, and villagers stop to chat on the grass",
+   "Online games need everyone on 0.12"
+  ],
+  "fixed": [
+   "Up and down on the choice wheel are the right way round",
+   "Spinning the stick counter-clockwise reels fish in. It was the wrong way round",
+   "The right stick moves the big map the right way up and down"
+  ]
+ },
+ {
+  "version": "0.11.1",
+  "date": "2026-12-28",
+  "name": "Eye to eye",
+  "about": "A small fix for the boss entrances.",
+  "top": [
+   "Bosses face the camera when they arrive"
+  ],
+  "fixed": [
+   "On the host's screen, bosses could look away from the camera during their entrance. They face it now."
+  ]
+ },
+ {
+  "version": "0.11",
+  "date": "2026-12-28",
+  "name": "Bring a friend",
+  "about": "Play with friends over the internet with a 4-digit code, and nothing extra to install. The caves, the enemies, the bosses, the magic and the sounds got a big makeover too.",
+  "top": [
+   "Host a game, share a 4-digit code and play together",
+   "Caves in five areas: three waves, a boss, a campsite",
+   "New looks and new moves for every enemy and boss",
+   "60 new weapons, 31 new spells and 24 new outfits"
+  ],
+  "added": [
+   "Host or join with a 4-digit code. No Radmin and no account needed.",
+   "Friends: add each other with a friend code, see who is online and join their open games.",
+   "Make your game open or private, even while you play.",
+   "Enemies drop tiny mana balls that fly to you.",
+   "Hold left, up or right on the D-pad and pick a potion or a spell with the right stick. On a keyboard, hold F, 5 or 6 and flick the mouse.",
+   "Magic for each hand: up on the D-pad is your left hand, right is your right hand.",
+   "Drop a shield for a friend.",
+   "Bigger text and menus for small screens, in the settings under Game.",
+   "60 new weapons, with something for every class.",
+   "31 new spells, and a whole school of shadow magic.",
+   "24 new outfits.",
+   "A farmers market in the middle of town. The villagers take turns selling things that suit them.",
+   "Every class stands and carries itself in its own way.",
+   "Enemies you set on fire burn, and you can see it.",
+   "Every weapon and every kind of magic sounds different when it hits.",
+   "You can see your own hands in first person."
+  ],
+  "changed": [
+   "Every cave has five areas now: three with a wave each, then a boss, then a campsite. The gate opens when you win.",
+   "No boss shows up twice, and each one looks at you at the end of its entrance.",
+   "Skeletons fall into a pile of bones, and everything else has its own way to go.",
+   "Slimes leave a wet smear behind them.",
+   "New sounds for every enemy, how it moves and how it falls. Weapon swings match what you see.",
+   "Healing potions work much faster, and you can drink another one while the first still works.",
+   "On a controller you reel fish in by spinning the right stick counter-clockwise.",
+   "New fishing animations, from the cast to the catch.",
+   "Sharper icons.",
+   "Mirk closed the curio shop and enjoys long walks now. Tansy sells the dyes.",
+   "Every enemy and boss has a sharper, more detailed body. Skeletons have dark, empty eye sockets.",
+   "Bosses wind up slowly and strike fast, and now and then they hold a blow back to catch you out.",
+   "The bosses have new names. Say hello to Gravemaw, the Walking Keep.",
+   "Lightning looks like lightning, fire looks like fire, and neither goes on forever.",
+   "Poison lasts longer.",
+   "Everybody holds their weapons properly, enemies too.",
+   "The toy shop is a corner store now.",
+   "Grass, trees and clothes move in the wind.",
+   "The class page fits on the screen in split screen.",
+   "Sitting down in the tavern no longer blocks your view.",
+   "Magic lights up whatever is around it, and so do burning enemies.",
+   "Every fire is made of see-through, moving flames now, from the campfires down to the candles, and lights up what is around it.",
+   "Magic gathers in your hand with spiralling lights and a circle of runes that draws itself while you charge.",
+   "Two spells run together into one knot between your hands, and two streams wind round each other.",
+   "A stream cannot be charged any more: hold a charged spell in the other hand and it feeds the stream.",
+   "Running, dodging and fighting cost no stamina in the hub."
+  ],
+  "removed": [
+   "The curio shop",
+   "The three D-pad spell slots",
+   "The toy shop"
+  ]
+ },
+ {
+  "version": "0.10.1.1",
+  "date": "2026-12-27",
+  "name": "Mind your head",
+  "about": "A small fix for the wizard's tower.",
+  "top": [
+   "You can climb the wizard's tower now"
+  ],
+  "added": [],
+  "changed": [
+   "Nothing blocks the stairs in the wizard's tower any more."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.10.1",
+  "date": "2026-12-27",
+  "name": "Pick a class, any class",
+  "about": "A small fix for controllers.",
+  "top": [
+   "You can pick your class with a controller now"
+  ],
+  "added": [],
+  "changed": [
+   "Left and right on the class page choose your class."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.10",
+  "date": "2026-12-26",
+  "name": "Choose your trouble",
+  "about": "Six classes, a wizard in a tower who will teach you magic, and caves that remember how far you got. The island got a big makeover too, with a proper castle hill, bigger homes and gardens.",
+  "top": [
+   "Six classes: Knight, Barbarian, Rogue, Ranger, Wizard and Cleric",
+   "Floors you clear stay cleared, and checkpoints are yours for good",
+   "A wizard's tower with its own story, and magic shops to go with it",
+   "Say a spell out loud to cast it"
+  ],
+  "added": [
+   "Pick one of six classes. Each has its own strengths and its own weapons, and the shops show what you can use.",
+   "Drop a weapon for a friend, or pick up what they left you.",
+   "Walk back through floors you've cleared. The gates are open and nothing is waiting for you.",
+   "A checkpoint every 5 floors that you keep, even if you die. In a group, you start from what everybody has reached.",
+   "Close the game after clearing a floor and you carry on from there.",
+   "Ozwin the wizard, his tower and a story of his own.",
+   "Two magic shops, with spells and charms for moondrops.",
+   "Say a spell's words into your microphone to cast it. The buttons still work.",
+   "Your bag opens as a magic circle over your palm.",
+   "Things happen in the caves now. Keep your eyes open.",
+   "New enemies, and bosses that know how to make an entrance.",
+   "Front yards, back yards, fences, low walls and patios. Villagers water their gardens.",
+   "Sit and lie down on the furniture at home.",
+   "The first time you play, the game finds your screen size and helps you fit everything on it. You can change it in the settings."
+  ],
+  "changed": [
+   "The castle stands on a real hill, with the cave in its side and a waterfall that comes from somewhere.",
+   "Homes are bigger inside.",
+   "The king has new quests.",
+   "Quieter fires.",
+   "More in the air: leaves on the roads, dust in the caves, spray at the falls, moths at the lamps and a sparkle when you find something."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.9",
+  "date": "2026-12-26",
+  "name": "Pick a head, any head",
+  "about": "Your characters float around the main menu now, waiting for you to pick one. Take the same one on your own or with friends and carry on either way. The first magic is in as well, and talking to people is a lot easier on the eyes.",
+  "top": [
+   "Your characters float around the main menu, and any of them can play alone or with friends",
+   "Magic: learn spells and cast them with your left hand",
+   "Every main story is open from the start",
+   "A big, clear talking box that waits for you"
+  ],
+  "added": [
+   "Pick your character from the main menu. Each one keeps its own progress, alone or with friends.",
+   "New games start on the moon, where you make your character and give it a name. Turn it around to have a proper look.",
+   "Spells for your left hand, with their own page in your bag.",
+   "The game saves by itself now and then when you walk into a new area.",
+   "A few graphics extras in the settings: film grain and a fish eye lens."
+  ],
+  "changed": [
+   "The king's story is still the main one, but Captain Dante's is open from the start too.",
+   "The king has a lot more to say, and he'd like you to come back and tell him how it went.",
+   "Quest talk sits in one big box. Press the button for the next line whenever you've read it.",
+   "The answer that moves a story along is always at the top, in yellow.",
+   "Villagers stop and look at you while you talk. They only know your name once you've met.",
+   "The maps show the places you need and nothing else. Your home and your friends' homes have bright badges, and the markers are bigger.",
+   "Only a controller that hasn't joined yet can hold its button to join on the same screen.",
+   "The view button goes in order: your own eyes, close, middle, far.",
+   "Simpler bars, a mini map without a border, sharper markers and a cleaner compass.",
+   "Stamina comes back a bit faster.",
+   "If a run goes wrong, you keep every moondrop you'd picked up.",
+   "Stand still with empty hands and you can look around yourself without turning. Your head follows, and looks at you from the front.",
+   "You can get into the tavern again.",
+   "The moon is much bigger, with craters.",
+   "Switching between full screen and a window no longer crashes the game",
+   "Quests now show one step at a time, with finished steps greyed out above",
+   "The cigarette pack sits properly in the hand on all four races. Put it away and it sticks out of your pocket, if your outfit has one.",
+   "Sit on the seesaw alone and a villager nearby comes over to join you.",
+   "The tug of war and the skipping rope are gone.",
+   "Dark cave corners aren't pitch black any more."
+  ],
+  "removed": [
+   "The count of enemies left. You see the wave number when a wave starts, and that's it."
+  ]
+ },
+ {
+  "version": "0.8",
+  "date": "2026-12-26",
+  "name": "The big one that got away",
+  "about": "Fishing got a complete do-over. The fish fights back now, you can see it doing it, and when you win you get to hold the thing up like you've just won a trophy.",
+  "top": [
+   "Fishing is a proper fight, and you can watch the fish try to escape",
+   "Fish go in your bag, so you can show them off, store them or put them in a tank",
+   "Aquariums with swaying plants, bubbles and moving light",
+   "Enemies and bosses wind up and swing like they mean it"
+  ],
+  "added": [
+   "Hooked fish run left, run right and jump clear out of the water. Lean against them to wear them out, and let go of the reel when they jump.",
+   "A Fish page in your bag. Pick one and hold it up for everybody to see.",
+   "Room for fish in your chest at home, next to the tank.",
+   "Plants, bubbles and rippling light in the aquarium and in your fish tank at home. The fish wag their tails now, too."
+  ],
+  "changed": [
+   "The fishing screen is new. One big word tells you what to do.",
+   "The aquarium takes a fish out of your bag now. If you were already playing, you get one of every kind you've caught that isn't in a tank yet.",
+   "Enemies have attack animations, and every boss moves to match the attack it's doing.",
+   "The red ring on the ground is a spinning ritual circle with sparks, and its lines open and close.",
+   "The walkway around the top of the lighthouse is wider, so there's room for all of you.",
+   "You can sit down at the end of the fishing deck again, and the middle of town no longer asks if you'd like to cast a line."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.7",
+  "date": "2026-12-26",
+  "name": "Somebody's up in the lighthouse",
+  "about": "New games open with a proper intro now, and the first climb up the lighthouse is something you should do with friends. Also the king is back on his throne. 0.6 dropped him under the castle floor. We're so sorry, your majesty.",
+  "top": [
+   "An opening for new games, and you land on a moonbeam",
+   "Two scenes in the lighthouse, starring you and your friends",
+   "Rain, and windows you can actually look out of",
+   "Slimes splat, ghosts poof, and every attack got new effects"
+  ],
+  "added": [
+   "A short opening when you start a new game. Loading an old one drops you in on a beam of moonlight.",
+   "The first time you climb the lighthouse, you and whoever's with you get a little scene on the stairs, and then another one at the top. Everybody sees their own wizard go first.",
+   "It rains after that, until somebody goes on a run.",
+   "You can see the whole island from the lighthouse windows.",
+   "A save button, and a button back to the main menu. Both are in the settings.",
+   "Ghosts vanish in a little puff instead of falling over. Slimes go splat."
+  ],
+  "changed": [
+   "The king stays on his throne, always. If you couldn't start the story in 0.6, you can now.",
+   "Sword swings, spells, hits and shockwaves are solid 3D shapes that crumble away.",
+   "Slimes glide along like slimes. No more arms, no more flying leaps.",
+   "The danger warning is a glowing ring of light around your head.",
+   "The D-pad menu is cleaner. Down on the D-pad steps through the camera distances and first person, and the button on the left only opens your inventory now.",
+   "Menus bounce a bit more."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.6.1",
+  "date": "2026-12-25",
+  "name": "Who left the fog machine on",
+  "about": "0.6 buried the whole town in fog, so you couldn't see any of the new stuff. Sorry! It's gone now.",
+  "top": [
+   "The town isn't buried in fog anymore",
+   "Everything else is the same as 0.6"
+  ],
+  "added": [],
+  "changed": [
+   "The fog in town is back to how it was before 0.6."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.6",
+  "date": "2026-12-25",
+  "name": "The old man in the lighthouse",
+  "about": "There's a lighthouse on the island now, and somebody lives in it. Go say hello to Captain Dante. Bring a friend, and maybe some tissues. The town got bigger too, and there's finally a place to get a drink.",
+  "top": [
+   "Captain Dante's story, in five chapters",
+   "An aquarium that fills up with the fish you catch",
+   "The Tipsy Newt, a tavern with food, ale and bad decisions",
+   "Decorate your own home, piece by piece"
+  ],
+  "added": [
+   "Captain Dante, who has been alone in his lighthouse for a very long time. Climb up, listen, and find out what he was locked up for.",
+   "An aquarium. Show it what you caught and it swims around in the big tanks for everybody.",
+   "A diving bell that goes down to somewhere very blue.",
+   "Four more fishing rods. Some you buy with moondrops, some you're given.",
+   "The Tipsy Newt. Grab a seat, order something, and the waiter brings it over. The ale does what ale does.",
+   "A home editor. Buy furniture, put it where you like, turn it, move it, or take it all back.",
+   "Villagers have homes and things to do all day now.",
+   "Puzzles, keys and locked vaults in the caves.",
+   "Riddles. They're hard. You've been warned.",
+   "You can share a cigarette with a friend."
+  ],
+  "changed": [
+   "You can fish anywhere near water, not just off the dock.",
+   "The town is bigger, and the map has a lot more on it. Your friends show up on it too.",
+   "Voices echo in the caves and sound close and quiet indoors."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.5.1",
+  "date": "2026-12-25",
+  "name": "The new monsters, for real this time",
+  "about": "We said 0.5 had new enemies. It didn't. The old ones got packed by mistake. Sorry about that! Here are the real ones.",
+  "top": [
+   "Every enemy and boss has a new body",
+   "They walk, crawl and hop differently now",
+   "Slimes drag themselves around by the arm"
+  ],
+  "added": [
+   "Slimes throw out an arm, grab the floor and haul themselves along. It's slow. It's also kind of gross.",
+   "New bodies for every enemy and all five bosses."
+  ],
+  "changed": [
+   "Slimes stopped sinking into the floor.",
+   "Enemies keep their feet on the ground on slopes and bumps."
+  ],
+  "removed": []
+ },
+ {
+  "version": "0.5",
+  "date": "2026-12-25",
+  "name": "Dealt a good hand",
+  "about": "The perk totems are back to being stone tablets, and now they get dealt to you like cards. There's new music and a dreamier main menu too.",
+  "top": [
+   "Perk tablets are real stone now, and they get dealt like cards",
+   "New sounds and music all over the place",
+   "Chunkier, lower-poly wizards",
+   "A ring of runes that shows where the next hit is coming from"
+  ],
+  "added": [
+   "New music for the areas and shops that didn't have their own.",
+   "A ring of runes around your head that shows where the next hit is coming from.",
+   "A dreamier main menu, with things floating by while you pick.",
+   "Settings are sorted into categories, and your character hangs out next to them."
+  ],
+  "changed": [
+   "The perk tablets are cracked, glowing stone. The one you're on lifts up a little.",
+   "Enemies now keep up with your permanent upgrades. Once a run starts, they grow along with your temporary ones too.",
+   "Players and Wickle have simpler, chunkier shapes. Same faces, though.",
+   "Talking to the king for the first time goes straight into his scene. With friends, it waits for everyone.",
+   "Holding a button to answer someone fills the same ring you see on doors.",
+   "The A and B buttons swapped places when you're talking to someone."
+  ],
+  "removed": [
+   "The old danger mark over your head. The rune ring does its job now."
+  ]
+ },
+ {
+  "version": "0.4",
+  "date": "2026-12-25",
+  "name": "Wickle sets up shop",
+  "about": "Moonlure finally has a main menu! There's also a strange little shopkeeper living in the caves now. He's friendly. Probably. This one is fresh out of the oven, so if something breaks, tell us.",
+  "top": [
+   "There's a main menu now, with three save files",
+   "Wickle runs the perk stall down in the caves",
+   "You can double jump, if you get lucky",
+   "Every perk is carved into a glowing totem"
+  ],
+  "added": [
+   "A real main menu. No more getting dropped straight into town.",
+   "Three save files. Copy one before you do something silly, or delete it and start over.",
+   "Wickle, who runs the stall between caves and hums his own little tune.",
+   "Double jump. It's a legendary perk, so don't expect it every run.",
+   "Second breath, a perk that gets your stamina coming back sooner.",
+   "Long legs, a perk that makes your stamina last longer."
+  ],
+  "changed": [
+   "You get one perk per stall now, so choose carefully. The good news is that they stack.",
+   "Pick perks with the left stick, the mouse or the arrow keys.",
+   "The dark tunnels between caves were way too long and everybody got lost. They're much shorter now, with glowing mushrooms to follow.",
+   "Potions got new pictures that look like something a wizard would own.",
+   "Your shard count is smaller and easier to read.",
+   "Escape opens settings, like you'd expect.",
+   "Trees stopped growing through people's houses.",
+   "You hold the button to pick what to say, so no more agreeing to things by accident.",
+   "On a controller, the choices line up with your buttons: Y, X, B, A from the top. B says goodbye.",
+   "On a keyboard, pick what to say with the mouse wheel, a click or 1 to 4.",
+   "B (or Circle) backs you out of menus. Selling moved to A.",
+   "Nobody smokes with two hands anymore.",
+   "In the caves, the left trigger is your second attack when you're holding a wand or two weapons.",
+   "Wands and staffs take both hands now, so no carrying a second item with them."
+  ],
+  "removed": [
+   "The potion list on the left of the screen. It was just in the way.",
+   "Picking perks with the D-pad."
+  ]
+ },
+ {
+  "version": "0.3",
+  "date": "2026-12-25",
+  "name": "Combos that hurt",
+  "about": "A small one, mostly about making fights feel better. Finish a combo and you'll see what we mean.",
+  "top": [
+   "Finish a combo and even bosses stumble",
+   "Daggers finally look like daggers",
+   "Your hotbar shows your actual weapons",
+   "Everyone has their old face back"
+  ],
+  "added": [
+   "Land a full sword or dagger combo and whatever you're hitting stumbles for about a second. Yes, bosses too.",
+   "A sneaky, crouched thief stance when your daggers are out.",
+   "Pictures of your own weapons in the hotbar and D-pad slots.",
+   "A bunny wizard icon."
+  ],
+  "changed": [
+   "Daggers are held backwards, and you cross your arms to block.",
+   "Players have their old faces back. The scary ones belong to the enemies.",
+   "The camera swings out wider when you talk to someone up close, so nobody's head is in the way.",
+   "Button hints moved above the D-pad. They used to hide behind it."
+  ]
+ },
+ {
+  "version": "0.2",
+  "date": "2026-12-25",
+  "name": "Home sweet home",
+  "about": "The big one. You get a house, enemies got meaner, and the town filled up.",
+  "top": [
+   "Everybody gets a house, and you can decorate it",
+   "Shields, blocking and parrying",
+   "Every enemy and boss was redone, with its own attacks",
+   "A mark pops up over your head right before you get hit",
+   "A bigger castle, a fishing dock and more homes in town",
+   "Your health, mana and stamina bars grow as you upgrade"
+  ],
+  "added": [
+   "A house for every player. It comes with a few things, and you can swap out all of them.",
+   "A furniture shop, because of course.",
+   "A wardrobe in every house, where you change outfits.",
+   "Shields! You can also block and parry with a sword.",
+   "A mark over your head right before an attack lands. When you see it, move.",
+   "Four quick items on the D-pad, shown in the bottom right.",
+   "A toy shop with a camera, a microphone and other nonsense.",
+   "Eyewear.",
+   "A fishing dock.",
+   "You can go inside villagers' houses now, and see their shadows in the lit windows.",
+   "Campfires. Rest at one and you'll heal.",
+   "Enemies sometimes drop health potions.",
+   "Poison spores, ground slams and other nasty tricks, depending on who you're fighting.",
+   "Each cave area has its own music, and it builds when a fight starts."
+  ],
+  "changed": [
+   "Every enemy and boss looks new and moves a lot smoother.",
+   "Upgrades you buy in the caves last for that run. The ones from town are yours for good.",
+   "If the whole group goes down, you drop back one area. You don't lose everything anymore.",
+   "The upgrade cauldron got a new menu you can scroll through.",
+   "Your health, mana and stamina bars start short and grow with your upgrades.",
+   "Villagers have more to say, and they don't all say the same thing.",
+   "The castle is bigger, and the cave entrance looks like it belongs in the hill.",
+   "First person is down on the D-pad now.",
+   "In fights on a controller, LT blocks. Hold X to talk instead.",
+   "When you play alone, the game waits for you while a menu is open."
+  ],
+  "removed": [
+   "Changing outfits from the menu. Use your wardrobe.",
+   "The crystal explosion when enemies died or a boss showed up."
+  ]
+ },
+ {
+  "version": "0.1",
+  "date": "2026-12-24",
+  "name": "Hello, world",
+  "about": "The first version friends could download. It was rough, but it was ours.",
+  "top": [
+   "A moonlit town with quests and a frog for a king",
+   "Shops for clothes, hats, weapons and potions",
+   "Runs into the crystal cave, with waves of enemies and bosses",
+   "Online play, voice chat and split screen for four",
+   "Dodging, parrying and swords that glow",
+   "See-through slimes and very unhappy ghosts"
+  ],
+  "added": [
+   "A moonlit town full of villagers, quests and a frog who is somehow the king.",
+   "Shops for clothes, hats, weapons and potions. You pay with moondrops you earn by playing.",
+   "Runs down into the crystal cave, with waves of enemies and a boss at the end.",
+   "Online play with friends.",
+   "Split screen for up to four people on one couch.",
+   "Voice chat.",
+   "Dodging, parrying and sword charges that glow.",
+   "Villagers you can talk to, with choices for what to say back.",
+   "See-through slimes, and ghosts with faces you won't like.",
+   "A mini map.",
+   "A controls page that shows whatever you're playing with, controller or keyboard."
+  ]
+ }
 ]
