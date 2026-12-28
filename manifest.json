@@ -1,12 +1,15 @@
 {
-    "version":  "0.10.1.1",
-    "date":  "2026-12-27",
+    "version":  "0.11",
+    "date":  "2026-12-28",
     "notes":  [
-                  "You can climb the wizard\u0027s tower now"
+                  "Host a game, share a 4-digit code and play together",
+                  "Caves in five areas: three waves, a boss, a campsite",
+                  "New looks and new moves for every enemy and boss",
+                  "60 new weapons, 31 new spells and 24 new outfits"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  657496578,
-    "update":  472018974,
+    "full":  680512403,
+    "update":  495192965,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -201,22 +204,34 @@
                       "zip":  45
                   },
                   {
+                      "p":  "EOSSDK-Win64-Shipping.dll",
+                      "size":  19932560,
+                      "sha":  "09305ddeddad52d5b4c70600d36a7035f1e77d1dcb863a0e19f14deb2090d0cf",
+                      "zip":  8482585
+                  },
+                  {
                       "p":  "Host a game.bat",
-                      "size":  923,
-                      "sha":  "5f0b5dbccd55b561101874b8e47fee210308c3144dadf973157f12f544fc521a",
-                      "zip":  531
+                      "size":  129,
+                      "sha":  "5aa4ddfca4d4e1b1e4af8035b88ad85cb66c8200220c6d1b1aaeaf36be1d3199",
+                      "zip":  130
                   },
                   {
                       "p":  "Join a friend.bat",
-                      "size":  775,
-                      "sha":  "101202caa0934e8b2876f665ee2bea297b5923fa89f2f6fd1f58ec396e7bd880",
-                      "zip":  451
+                      "size":  134,
+                      "sha":  "9c18310d54ea0a218763b696653d03c522cf7da50012f5e6c16ca0629de42989",
+                      "zip":  133
+                  },
+                  {
+                      "p":  "MoonLink.exe",
+                      "size":  110592,
+                      "sha":  "78be423bd4c91d9a461bc1aa341ac20ade7e392c43cd19b0a7596435e3aae8ef",
+                      "zip":  93185
                   },
                   {
                       "p":  "Moonlure.exe",
-                      "size":  161792,
-                      "sha":  "0a1dacad495078d3bccfdebe0d03ddc5be11e1bfe3ad60457da35039e333085e",
-                      "zip":  156263
+                      "size":  162816,
+                      "sha":  "412b14c3dcb357ed31295876461c5b75097c733d48aa2f5a46f3edb3132fb5a3",
+                      "zip":  156533
                   },
                   {
                       "p":  "Moonlure/Content/Paks/global.ucas",
@@ -232,21 +247,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11671980,
-                      "sha":  "a8b0c0ed2d6d17745d1c2e838d308a1e1c2bf49cdca3c4d02839716265775715",
-                      "zip":  10295511
+                      "size":  11698612,
+                      "sha":  "c300e72f784e3948b893f160316d83836811f5b152e29bc9097ac9760800e4f7",
+                      "zip":  10323727
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  474003904,
-                      "sha":  "b290f6e3fa23a734f9721cebc5ecb6a00fb99f6a4f68627c7b46c37ba0ee04de",
-                      "zip":  461315376
+                      "size":  489702272,
+                      "sha":  "3b5d060048fcbfe87cdcdc2e4ac94f681adbf8e2c59e35f2972496214337ea24",
+                      "zip":  475665818
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  702725,
-                      "sha":  "54c8725efd200200bdbf65c73f67f4fb1d6c01f66c26f45a007860134ed8cc0a",
-                      "zip":  400179
+                      "size":  816731,
+                      "sha":  "e6a876c381c7a2fd36b82fcb37a5b3f2eaed4c15d27c5a3e4a29b6bf7415aae9",
+                      "zip":  462281
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -256,33 +271,43 @@
                   },
                   {
                       "p":  "NOTICES.txt",
-                      "size":  111,
-                      "sha":  "ba49ae5586f817b36a2772269f71f899cb1f54b5f2720fad951319edd5e140b8",
-                      "zip":  119
+                      "size":  174,
+                      "sha":  "eba66f29711b3a2661560434a3e02e7ae31aba7e7ad77ecb73fbf9182218e420",
+                      "zip":  160
                   },
                   {
                       "p":  "Play Moonlure.bat",
-                      "size":  571,
-                      "sha":  "1b6d6f67ddc8d533b3b00f635a0aa86f8cdc5bd01b9ed28a3eb2532be16edf8a",
-                      "zip":  363
+                      "size":  51,
+                      "sha":  "b26a3937b74048502f0c31802981c1bfab0f70ab41a1bfe2429ff29a5ddd1072",
+                      "zip":  70
                   },
                   {
                       "p":  "READ ME FIRST.txt",
-                      "size":  1322,
-                      "sha":  "c69fbd02e55fa3150daa80bcd57ed8194aa817815c2b973eabdb39395b619166",
-                      "zip":  665
+                      "size":  724,
+                      "sha":  "5bc5eac8ac1ffc4f17592f47068c032d150cf1a77bea356846cda7782004da01",
+                      "zip":  437
                   },
                   {
                       "p":  "TalkEars.exe",
                       "size":  15872,
-                      "sha":  "cfbcc07feee6d36fc1dd9c60319c29e5846a62878f4b432481ab880abba692fd",
-                      "zip":  7908
+                      "sha":  "de4fe6406fb0917bffe114b0a3c5a3b4432a72abe39adf0ac525616a7507d812",
+                      "zip":  7906
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.11",
+                    "date":  "2026-12-28",
+                    "notes":  [
+                                  "Host a game, share a 4-digit code and play together",
+                                  "Caves in five areas: three waves, a boss, a campsite",
+                                  "New looks and new moves for every enemy and boss",
+                                  "60 new weapons, 31 new spells and 24 new outfits"
+                              ]
+                },
                 {
                     "version":  "0.10.1.1",
                     "date":  "2026-12-27",
