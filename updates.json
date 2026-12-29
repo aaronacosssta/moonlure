@@ -1,5 +1,35 @@
 [
  {
+  "version": "0.12.1",
+  "date": "2026-12-28",
+  "name": "Look what I found",
+  "about": "Quest finds are real things you can see and hold up, every spell comes to you when you learn it, and you can host or join friends without leaving your game.",
+  "top": [
+   "Host or join a friend from inside your game",
+   "Every spell comes to you when you learn it",
+   "Quest items you can see, pick up and show off"
+  ],
+  "added": [
+   "Settings has a Friends page: start hosting, join a friend on your list, or type their code, without going to the main menu",
+   "All 60 spells have their own picture, so you can tell bolts from streams: bolts fly with short dashes behind them, streams pour out of a glowing orb",
+   "Learning a spell is a moment: the magic arrives, circles you and sinks in, and your character reaches for it and celebrates. Each school of magic comes in its own way, and everyone near you sees it",
+   "Your character holds up what you find for everyone to see",
+   "A bronze skull at the old stone ring",
+   "New models for moon sugar, sour crystals and the storm pearl"
+  ],
+  "changed": [
+   "Things to find float and turn above the grass, so you can spot them",
+   "You walk right up to a thing before you pick it up",
+   "Online games need everyone on 0.12.1",
+   "The spell wheel keeps its pictures big however many spells you know, and shows the one you point at in the middle with how it is cast"
+  ],
+  "fixed": [
+   "The bronze disc at the stone ring could not be seen. It is a skull now, and it sees you",
+   "You no longer carry things you have not found yet",
+   "In first person your own smiling eyes no longer float in front of you"
+  ]
+ },
+ {
   "version": "0.12",
   "date": "2026-12-28",
   "name": "Swing for the moon",
