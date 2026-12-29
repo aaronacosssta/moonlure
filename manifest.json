@@ -1,14 +1,14 @@
 {
-    "version":  "0.12",
+    "version":  "0.12.1",
     "date":  "2026-12-28",
     "notes":  [
-                  "New weapon swings with trails that follow the blade",
-                  "Bigger caves",
-                  "Every shop has its own front"
+                  "Host or join a friend from inside your game",
+                  "Every spell comes to you when you learn it",
+                  "Quest items you can see, pick up and show off"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  693748299,
-    "update":  499695628,
+    "full":  694653207,
+    "update":  500600536,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -247,20 +247,20 @@
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
                       "size":  11698612,
-                      "sha":  "a9f0a512a14d094b31c89701db6a94f6d7274f6762d46f796f8c59cce9198150",
-                      "zip":  10323974
+                      "sha":  "9931b27db1a695d7e85f7fb1ffcd089e7988dcf48e4f02bbee2237dec70ca566",
+                      "zip":  10324308
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  503378864,
-                      "sha":  "b7c5a0d2424768ca8173d75cff063a4580d1481037f666e5f5d2fa5f21fb8c47",
-                      "zip":  488897087
+                      "size":  504306800,
+                      "sha":  "66d4dea43e1c0d656fd86a138fb1b655440d52a8cd69aea6364a1c42e5bb231c",
+                      "zip":  489800258
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  825892,
-                      "sha":  "16aa5f50eafc10232ea2928c606e4f1150768bb95724ddc2f72382159c282bb4",
-                      "zip":  466657
+                      "size":  827215,
+                      "sha":  "e82f46faaff87d9151052f1997802b73002ff1a9b511db2db023748cb6d59ff6",
+                      "zip":  468062
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -289,14 +289,23 @@
                   {
                       "p":  "TalkEars.exe",
                       "size":  15872,
-                      "sha":  "ee6530a94db44cd08c89ec9cad8b165e625c5c899d895fbc176b099a5d2f092f",
-                      "zip":  7910
+                      "sha":  "7a18d02ce1d7b125720d1185b55bc6adb31fc5e577603d5aa7da358f9b06542f",
+                      "zip":  7908
                   }
               ],
     "gone":  [
 
              ],
     "log":  [
+                {
+                    "version":  "0.12.1",
+                    "date":  "2026-12-28",
+                    "notes":  [
+                                  "Host or join a friend from inside your game",
+                                  "Every spell comes to you when you learn it",
+                                  "Quest items you can see, pick up and show off"
+                              ]
+                },
                 {
                     "version":  "0.12",
                     "date":  "2026-12-28",
