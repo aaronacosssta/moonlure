@@ -1,14 +1,14 @@
 {
-    "version":  "0.12.1",
-    "date":  "2026-12-28",
+    "version":  "0.13",
+    "date":  "2027-01-02",
     "notes":  [
-                  "Host or join a friend from inside your game",
-                  "Every spell comes to you when you learn it",
-                  "Quest items you can see, pick up and show off"
+                  "New caves every run",
+                  "30 new powers that work together",
+                  "The weekly cave, the same for everyone"
               ],
     "base":  "https://github.com/aaronacosssta/moonlure/releases/download/files/",
-    "full":  694653207,
-    "update":  500600536,
+    "full":  895477791,
+    "update":  701425120,
     "files":  [
                   {
                       "p":  "Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
@@ -246,21 +246,21 @@
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.pak",
-                      "size":  11698612,
-                      "sha":  "9931b27db1a695d7e85f7fb1ffcd089e7988dcf48e4f02bbee2237dec70ca566",
-                      "zip":  10324308
+                      "size":  11710908,
+                      "sha":  "7df36685dd7f53c8b16c25738d3906274c5352a432cb87f4fa5f898bdf71409f",
+                      "zip":  10334496
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.ucas",
-                      "size":  504306800,
-                      "sha":  "66d4dea43e1c0d656fd86a138fb1b655440d52a8cd69aea6364a1c42e5bb231c",
-                      "zip":  489800258
+                      "size":  708232288,
+                      "sha":  "b0205d54072ede0019d7681e504d4272f3cf79ffd0f4aebb0f9bdbdbaf72def2",
+                      "zip":  690538083
                   },
                   {
                       "p":  "Moonlure/Content/Paks/Moonlure-Windows.utoc",
-                      "size":  827215,
-                      "sha":  "e82f46faaff87d9151052f1997802b73002ff1a9b511db2db023748cb6d59ff6",
-                      "zip":  468062
+                      "size":  973239,
+                      "sha":  "0715e2f3c8a44ff6174e41eb6236d5d998152f07125a60c2267895476f7104a9",
+                      "zip":  544633
                   },
                   {
                       "p":  "MoonlureGame.exe",
@@ -289,7 +289,7 @@
                   {
                       "p":  "TalkEars.exe",
                       "size":  15872,
-                      "sha":  "7a18d02ce1d7b125720d1185b55bc6adb31fc5e577603d5aa7da358f9b06542f",
+                      "sha":  "a15b2a9649995ecec873a2f4659e84b5bff68858c3431eafbafe869fbb4cc009",
                       "zip":  7908
                   }
               ],
@@ -297,6 +297,15 @@
 
              ],
     "log":  [
+                {
+                    "version":  "0.13",
+                    "date":  "2027-01-02",
+                    "notes":  [
+                                  "New caves every run",
+                                  "30 new powers that work together",
+                                  "The weekly cave, the same for everyone"
+                              ]
+                },
                 {
                     "version":  "0.12.1",
                     "date":  "2026-12-28",
