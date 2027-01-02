@@ -1,5 +1,38 @@
 [
  {
+  "version": "0.13",
+  "date": "2027-01-02",
+  "name": "No two nights the same",
+  "about": "The caves are put together new for every run, with 30 more powers, two ways to choose from, things that can happen on any floor, a cave of the week, and a town that grows with everyone you bring home.",
+  "top": [
+   "New caves every run",
+   "30 new powers that work together",
+   "The weekly cave, the same for everyone"
+  ],
+  "added": [
+   "Cave floors are put together fresh for every run, the same for your whole group",
+   "30 new powers that feed each other: fire that spreads, steam, shattering ice, chained lightning, plague, and four that only work with friends",
+   "Two stones by the way out let you pick the next floor: a calm one, or a dangerous one with a bigger prize",
+   "Cursed chests: a strong power now, for a harder floor",
+   "The weekly cave: four floors with their own rule and a prize of moondrops. Everybody gets the same cave that week",
+   "A treasure thief who runs from you with a full purse",
+   "People locked in cages. Beat the floor, let them out, and they go home to town",
+   "Caves that come down once you have won: run for the gate",
+   "Hidden rooms behind a crack of light",
+   "Rival wizards who call rocks down on you and leave a power for everybody",
+   "The town grows: every floor you win and everyone you bring home adds hearts, and hearts bring eight new things to the square, up to the great moon tree",
+   "A collection page in your book: every creature, every power, and what the town gets next"
+  ],
+  "changed": [
+   "The whole group sees the town of whoever brought home the most",
+   "Powers from your old saves are kept",
+   "Online games need everyone on 0.13"
+  ],
+  "fixed": [
+   "The cave map marks you in the right place in every cave",
+   "Fallen rocks and the marks from big attacks clear away and no longer pile up"
+  ]
+ }, {
   "version": "0.12.1",
   "date": "2026-12-28",
   "name": "Look what I found",
